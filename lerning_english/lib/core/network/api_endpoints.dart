@@ -1,7 +1,7 @@
 abstract class ApiEndpoints {
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://localhost:3000',
+    defaultValue: 'https://be-bready-app.onrender.com',
   );
 
   static const String register = '/auth/register';
