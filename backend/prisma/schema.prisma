@@ -1,0 +1,114 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  username     String   @unique
+  name         String   @default("")
+  passwordHash String   @map("password_hash")
+  timezone     String   @default("Asia/Ho_Chi_Minh")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  userCards    UserCard[]
+  reviewLogs   ReviewLog[]
+  settings     UserSetting?
+
+  @@map("users")
+}
+
+model Course {
+  id          String   @id @default(uuid())
+  name        String
+  description String   @default("")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  decks       Deck[]
+
+  @@map("courses")
+}
+
+model Deck {
+  id          String   @id @default(uuid())
+  courseId    String?  @map("course_id")
+  name        String
+  description String   @default("")
+  category    String   @default("Uncategorized")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  course      Course?  @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  cards       Card[]
+
+  @@map("decks")
+}
+
+model Card {
+  id       String  @id @default(uuid())
+  deckId   String  @map("deck_id")
+  front    String
+  back     String
+  example  String  @default("")
+  position Int     @default(0)
+
+  deck       Deck       @relation(fields: [deckId], references: [id], onDelete: Cascade)
+  userCards  UserCard[]
+  reviewLogs ReviewLog[]
+
+  @@index([deckId, position])
+  @@map("cards")
+}
+
+model UserCard {
+  userId        String    @map("user_id")
+  cardId        String    @map("card_id")
+  level         Int       @default(0)
+  easeFactor    Float     @default(2.5) @map("ease_factor")
+  interval      Int       @default(1)
+  dueDate       DateTime  @map("due_date") @db.Date
+  repetition    Int       @default(0)
+  forgotCount   Int       @default(0) @map("forgot_count")
+  firstSeenDate DateTime? @map("first_seen_date") @db.Date
+  skipped       Boolean   @default(false)
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+  version       BigInt    @default(0)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+
+  @@id([userId, cardId])
+  @@index([userId, dueDate])
+  @@map("user_cards")
+}
+
+model ReviewLog {
+  id               String   @id @default(uuid())
+  userId           String   @map("user_id")
+  cardId           String   @map("card_id")
+  reviewedAt       DateTime @map("reviewed_at")
+  localDate        DateTime @map("local_date") @db.Date
+  quality          Int
+  clientEventId    String   @map("client_event_id")
+  algorithmVersion String   @default("level-srs-v1") @map("algorithm_version")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, clientEventId])
+  @@index([userId, localDate])
+  @@map("review_logs")
+}
+
+model UserSetting {
+  userId      String @id @map("user_id")
+  cardsPerDay Int    @default(20) @map("cards_per_day")
+  companion   String @default("happy")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_settings")
+}

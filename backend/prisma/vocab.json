@@ -1,0 +1,1608 @@
+{
+  "course": {
+    "name": "1000 từ cơ bản",
+    "description": "1000 từ vựng tiếng Anh nền tảng, chia thành 100 chủ đề"
+  },
+  "topics": [
+    {
+      "name": "Family Members",
+      "category": "People",
+      "words": [
+        {"w": "Father", "m": "Bố, cha", "e": "My father works in a bank."},
+        {"w": "Mother", "m": "Mẹ", "e": "My mother cooks delicious food."},
+        {"w": "Brother", "m": "Anh trai, em trai", "e": "I have one older brother."},
+        {"w": "Sister", "m": "Chị gái, em gái", "e": "My sister is a teacher."},
+        {"w": "Grandfather", "m": "Ông", "e": "My grandfather is eighty years old."},
+        {"w": "Grandmother", "m": "Bà", "e": "My grandmother tells great stories."},
+        {"w": "Uncle", "m": "Chú, bác, cậu", "e": "My uncle lives abroad."},
+        {"w": "Aunt", "m": "Cô, dì, bác gái", "e": "My aunt visits us every summer."},
+        {"w": "Cousin", "m": "Anh chị em họ", "e": "My cousin is the same age as me."},
+        {"w": "Parents", "m": "Bố mẹ", "e": "My parents love traveling."}
+      ]
+    },
+    {
+      "name": "Parts of the Body",
+      "category": "People",
+      "words": [
+        {"w": "Head", "m": "Đầu", "e": "He hit his head on the door."},
+        {"w": "Hand", "m": "Bàn tay", "e": "Please raise your hand."},
+        {"w": "Arm", "m": "Cánh tay", "e": "She broke her arm."},
+        {"w": "Leg", "m": "Chân", "e": "My legs are tired after running."},
+        {"w": "Foot", "m": "Bàn chân", "e": "My foot hurts."},
+        {"w": "Eye", "m": "Mắt", "e": "She has blue eyes."},
+        {"w": "Ear", "m": "Tai", "e": "Rabbits have long ears."},
+        {"w": "Nose", "m": "Mũi", "e": "My nose is blocked."},
+        {"w": "Mouth", "m": "Miệng", "e": "Open your mouth, please."},
+        {"w": "Shoulder", "m": "Vai", "e": "He carried the bag on his shoulder."}
+      ]
+    },
+    {
+      "name": "Describing People",
+      "category": "People",
+      "words": [
+        {"w": "Tall", "m": "Cao", "e": "He is very tall."},
+        {"w": "Short", "m": "Thấp, ngắn", "e": "She is short but strong."},
+        {"w": "Young", "m": "Trẻ", "e": "The young man helped me."},
+        {"w": "Old", "m": "Già, cũ", "e": "My grandfather is old."},
+        {"w": "Handsome", "m": "Đẹp trai", "e": "He is a handsome actor."},
+        {"w": "Beautiful", "m": "Đẹp, xinh đẹp", "e": "She has a beautiful smile."},
+        {"w": "Thin", "m": "Gầy, mỏng", "e": "The model is very thin."},
+        {"w": "Fat", "m": "Béo, mập", "e": "The cat is a bit fat."},
+        {"w": "Strong", "m": "Khỏe, mạnh", "e": "He is strong enough to lift it."},
+        {"w": "Weak", "m": "Yếu", "e": "She felt weak after the illness."}
+      ]
+    },
+    {
+      "name": "Personalities",
+      "category": "People",
+      "words": [
+        {"w": "Kind", "m": "Tử tế", "e": "She is kind to everyone."},
+        {"w": "Honest", "m": "Trung thực", "e": "An honest person never lies."},
+        {"w": "Friendly", "m": "Thân thiện", "e": "The staff are very friendly."},
+        {"w": "Shy", "m": "Nhút nhát", "e": "He is too shy to speak."},
+        {"w": "Brave", "m": "Dũng cảm", "e": "The brave firefighter saved them."},
+        {"w": "Lazy", "m": "Lười biếng", "e": "Don't be lazy on weekends."},
+        {"w": "Generous", "m": "Hào phóng", "e": "She is generous with her time."},
+        {"w": "Polite", "m": "Lịch sự", "e": "Always be polite to guests."},
+        {"w": "Clever", "m": "Thông minh", "e": "He is a clever student."},
+        {"w": "Patient", "m": "Kiên nhẫn", "e": "A good teacher must be patient."}
+      ]
+    },
+    {
+      "name": "Daily Routines",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Wake up", "m": "Thức dậy", "e": "I wake up at six every day."},
+        {"w": "Get up", "m": "Ra khỏi giường", "e": "She gets up early."},
+        {"w": "Brush teeth", "m": "Đánh răng", "e": "Brush your teeth twice a day."},
+        {"w": "Take a shower", "m": "Tắm vòi sen", "e": "He takes a shower before work."},
+        {"w": "Have breakfast", "m": "Ăn sáng", "e": "We have breakfast together."},
+        {"w": "Go to work", "m": "Đi làm", "e": "I go to work by bus."},
+        {"w": "Have lunch", "m": "Ăn trưa", "e": "They have lunch at noon."},
+        {"w": "Come home", "m": "Về nhà", "e": "She comes home at five."},
+        {"w": "Have dinner", "m": "Ăn tối", "e": "We have dinner at seven."},
+        {"w": "Go to bed", "m": "Đi ngủ", "e": "The children go to bed at nine."}
+      ]
+    },
+    {
+      "name": "Household Chores",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Clean", "m": "Lau dọn", "e": "I clean the house on Sundays."},
+        {"w": "Wash", "m": "Rửa, giặt", "e": "Please wash the dishes."},
+        {"w": "Cook", "m": "Nấu ăn", "e": "She cooks dinner every night."},
+        {"w": "Sweep", "m": "Quét", "e": "He sweeps the floor."},
+        {"w": "Iron", "m": "Là, ủi", "e": "I need to iron my shirt."},
+        {"w": "Vacuum", "m": "Hút bụi", "e": "She vacuums the carpet."},
+        {"w": "Tidy up", "m": "Dọn dẹp gọn gàng", "e": "Tidy up your room, please."},
+        {"w": "Do laundry", "m": "Giặt giũ", "e": "I do the laundry on weekends."},
+        {"w": "Take out trash", "m": "Đổ rác", "e": "He takes out the trash daily."},
+        {"w": "Water plants", "m": "Tưới cây", "e": "She waters the plants every morning."}
+      ]
+    },
+    {
+      "name": "Rooms in a House",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Living room", "m": "Phòng khách", "e": "We watch TV in the living room."},
+        {"w": "Bedroom", "m": "Phòng ngủ", "e": "My bedroom is upstairs."},
+        {"w": "Kitchen", "m": "Nhà bếp", "e": "She is cooking in the kitchen."},
+        {"w": "Bathroom", "m": "Phòng tắm", "e": "The bathroom is on the left."},
+        {"w": "Dining room", "m": "Phòng ăn", "e": "We eat in the dining room."},
+        {"w": "Garage", "m": "Nhà để xe", "e": "The car is in the garage."},
+        {"w": "Garden", "m": "Vườn", "e": "There are roses in the garden."},
+        {"w": "Balcony", "m": "Ban công", "e": "She drinks coffee on the balcony."},
+        {"w": "Attic", "m": "Gác mái", "e": "We keep old boxes in the attic."},
+        {"w": "Basement", "m": "Tầng hầm", "e": "The basement is dark and cold."}
+      ]
+    },
+    {
+      "name": "Furniture",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Table", "m": "Cái bàn", "e": "Put the plates on the table."},
+        {"w": "Chair", "m": "Cái ghế", "e": "Please sit on this chair."},
+        {"w": "Sofa", "m": "Ghế sô pha", "e": "The cat sleeps on the sofa."},
+        {"w": "Bed", "m": "Giường", "e": "My bed is very comfortable."},
+        {"w": "Wardrobe", "m": "Tủ quần áo", "e": "Her clothes are in the wardrobe."},
+        {"w": "Shelf", "m": "Kệ, giá", "e": "The books are on the shelf."},
+        {"w": "Desk", "m": "Bàn làm việc", "e": "I study at my desk."},
+        {"w": "Drawer", "m": "Ngăn kéo", "e": "The keys are in the drawer."},
+        {"w": "Mirror", "m": "Gương", "e": "She looks in the mirror."},
+        {"w": "Curtain", "m": "Rèm cửa", "e": "Please close the curtains."}
+      ]
+    },
+    {
+      "name": "Kitchen Items",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Knife", "m": "Dao", "e": "Be careful with the knife."},
+        {"w": "Fork", "m": "Nĩa", "e": "Eat the cake with a fork."},
+        {"w": "Spoon", "m": "Thìa, muỗng", "e": "Stir the soup with a spoon."},
+        {"w": "Plate", "m": "Đĩa", "e": "The plate is full of rice."},
+        {"w": "Bowl", "m": "Bát, tô", "e": "She ate a bowl of noodles."},
+        {"w": "Cup", "m": "Cốc, tách", "e": "I want a cup of tea."},
+        {"w": "Pan", "m": "Chảo", "e": "Fry the eggs in the pan."},
+        {"w": "Pot", "m": "Nồi", "e": "The soup is in the pot."},
+        {"w": "Stove", "m": "Bếp lò", "e": "Turn off the stove."},
+        {"w": "Fridge", "m": "Tủ lạnh", "e": "The milk is in the fridge."}
+      ]
+    },
+    {
+      "name": "Bathroom Items",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Towel", "m": "Khăn tắm", "e": "Dry your hands with the towel."},
+        {"w": "Soap", "m": "Xà phòng", "e": "Wash your hands with soap."},
+        {"w": "Shampoo", "m": "Dầu gội", "e": "I ran out of shampoo."},
+        {"w": "Toothbrush", "m": "Bàn chải đánh răng", "e": "I need a new toothbrush."},
+        {"w": "Toothpaste", "m": "Kem đánh răng", "e": "Put toothpaste on the brush."},
+        {"w": "Comb", "m": "Lược", "e": "She combs her hair."},
+        {"w": "Razor", "m": "Dao cạo", "e": "He shaves with a razor."},
+        {"w": "Sink", "m": "Bồn rửa", "e": "Wash the dishes in the sink."},
+        {"w": "Shower", "m": "Vòi sen", "e": "The shower water is warm."},
+        {"w": "Mirror", "m": "Gương", "e": "Clean the bathroom mirror."}
+      ]
+    },
+    {
+      "name": "Fruits",
+      "category": "Food",
+      "words": [
+        {"w": "Apple", "m": "Táo", "e": "An apple a day keeps the doctor away."},
+        {"w": "Banana", "m": "Chuối", "e": "Monkeys love bananas."},
+        {"w": "Orange", "m": "Cam", "e": "I drink orange juice every morning."},
+        {"w": "Grape", "m": "Nho", "e": "These grapes are sweet."},
+        {"w": "Mango", "m": "Xoài", "e": "Mango is my favorite fruit."},
+        {"w": "Watermelon", "m": "Dưa hấu", "e": "Watermelon is great in summer."},
+        {"w": "Strawberry", "m": "Dâu tây", "e": "She likes strawberry cake."},
+        {"w": "Pineapple", "m": "Dứa, thơm", "e": "Pineapple is sweet and sour."},
+        {"w": "Lemon", "m": "Chanh", "e": "Add some lemon to the tea."},
+        {"w": "Peach", "m": "Đào", "e": "The peach is soft and juicy."}
+      ]
+    },
+    {
+      "name": "Vegetables",
+      "category": "Food",
+      "words": [
+        {"w": "Carrot", "m": "Cà rốt", "e": "Rabbits eat carrots."},
+        {"w": "Potato", "m": "Khoai tây", "e": "I love mashed potatoes."},
+        {"w": "Tomato", "m": "Cà chua", "e": "Add tomatoes to the salad."},
+        {"w": "Onion", "m": "Hành tây", "e": "Onions make me cry."},
+        {"w": "Cabbage", "m": "Bắp cải", "e": "She bought a fresh cabbage."},
+        {"w": "Cucumber", "m": "Dưa chuột", "e": "Cucumber is cool and crunchy."},
+        {"w": "Spinach", "m": "Rau bina", "e": "Spinach is full of iron."},
+        {"w": "Garlic", "m": "Tỏi", "e": "Garlic adds great flavor."},
+        {"w": "Pepper", "m": "Ớt chuông, hạt tiêu", "e": "Cut the pepper into slices."},
+        {"w": "Mushroom", "m": "Nấm", "e": "These mushrooms are delicious."}
+      ]
+    },
+    {
+      "name": "Meat and Seafood",
+      "category": "Food",
+      "words": [
+        {"w": "Beef", "m": "Thịt bò", "e": "We had beef for dinner."},
+        {"w": "Pork", "m": "Thịt heo", "e": "Pork is popular in many dishes."},
+        {"w": "Chicken", "m": "Thịt gà", "e": "Fried chicken is delicious."},
+        {"w": "Fish", "m": "Cá", "e": "Fish is good for your brain."},
+        {"w": "Shrimp", "m": "Tôm", "e": "I ordered grilled shrimp."},
+        {"w": "Crab", "m": "Cua", "e": "Crab meat is sweet."},
+        {"w": "Lobster", "m": "Tôm hùm", "e": "Lobster is quite expensive."},
+        {"w": "Squid", "m": "Mực", "e": "Fried squid is a tasty snack."},
+        {"w": "Duck", "m": "Thịt vịt", "e": "Roast duck is a famous dish."},
+        {"w": "Salmon", "m": "Cá hồi", "e": "Salmon is rich in omega-3."}
+      ]
+    },
+    {
+      "name": "Drinks",
+      "category": "Food",
+      "words": [
+        {"w": "Water", "m": "Nước", "e": "Drink plenty of water."},
+        {"w": "Coffee", "m": "Cà phê", "e": "I need a coffee in the morning."},
+        {"w": "Tea", "m": "Trà", "e": "She drinks green tea."},
+        {"w": "Milk", "m": "Sữa", "e": "Children should drink milk."},
+        {"w": "Juice", "m": "Nước ép", "e": "Fresh juice is healthy."},
+        {"w": "Beer", "m": "Bia", "e": "He had a cold beer."},
+        {"w": "Wine", "m": "Rượu vang", "e": "Red wine goes with steak."},
+        {"w": "Soda", "m": "Nước ngọt có ga", "e": "Soda has a lot of sugar."},
+        {"w": "Smoothie", "m": "Sinh tố", "e": "I made a banana smoothie."},
+        {"w": "Cocktail", "m": "Cocktail", "e": "They ordered fruity cocktails."}
+      ]
+    },
+    {
+      "name": "Cooking Verbs",
+      "category": "Food",
+      "words": [
+        {"w": "Boil", "m": "Luộc, đun sôi", "e": "Boil the water first."},
+        {"w": "Fry", "m": "Chiên, rán", "e": "Fry the eggs for breakfast."},
+        {"w": "Bake", "m": "Nướng (lò)", "e": "She bakes bread on Sundays."},
+        {"w": "Grill", "m": "Nướng (vỉ)", "e": "We grilled meat in the garden."},
+        {"w": "Steam", "m": "Hấp", "e": "Steam the vegetables to keep nutrients."},
+        {"w": "Chop", "m": "Băm, chặt", "e": "Chop the onions finely."},
+        {"w": "Stir", "m": "Khuấy", "e": "Stir the soup gently."},
+        {"w": "Mix", "m": "Trộn", "e": "Mix the flour and sugar."},
+        {"w": "Pour", "m": "Rót, đổ", "e": "Pour the milk into the bowl."},
+        {"w": "Peel", "m": "Gọt vỏ", "e": "Peel the potatoes before cooking."}
+      ]
+    },
+    {
+      "name": "Tastes and Flavors",
+      "category": "Food",
+      "words": [
+        {"w": "Sweet", "m": "Ngọt", "e": "This cake is too sweet."},
+        {"w": "Sour", "m": "Chua", "e": "Lemons are sour."},
+        {"w": "Salty", "m": "Mặn", "e": "The soup is a bit salty."},
+        {"w": "Bitter", "m": "Đắng", "e": "Black coffee tastes bitter."},
+        {"w": "Spicy", "m": "Cay", "e": "I love spicy food."},
+        {"w": "Delicious", "m": "Ngon", "e": "The meal was delicious."},
+        {"w": "Fresh", "m": "Tươi", "e": "These vegetables are fresh."},
+        {"w": "Tasty", "m": "Ngon miệng", "e": "What a tasty dish!"},
+        {"w": "Greasy", "m": "Nhiều dầu mỡ", "e": "Fast food is often greasy."},
+        {"w": "Crispy", "m": "Giòn", "e": "The fried chicken is crispy."}
+      ]
+    },
+    {
+      "name": "At the Restaurant",
+      "category": "Food",
+      "words": [
+        {"w": "Menu", "m": "Thực đơn", "e": "Can I see the menu, please?"},
+        {"w": "Waiter", "m": "Bồi bàn", "e": "The waiter took our order."},
+        {"w": "Order", "m": "Gọi món", "e": "We ordered two pizzas."},
+        {"w": "Bill", "m": "Hóa đơn", "e": "Could I have the bill, please?"},
+        {"w": "Tip", "m": "Tiền boa", "e": "We left a generous tip."},
+        {"w": "Reserve", "m": "Đặt chỗ", "e": "I reserved a table for two."},
+        {"w": "Dessert", "m": "Món tráng miệng", "e": "What's for dessert?"},
+        {"w": "Appetizer", "m": "Món khai vị", "e": "We shared an appetizer."},
+        {"w": "Main course", "m": "Món chính", "e": "The main course was steak."},
+        {"w": "Recommend", "m": "Gợi ý, đề xuất", "e": "What do you recommend?"}
+      ]
+    },
+    {
+      "name": "Desserts and Snacks",
+      "category": "Food",
+      "words": [
+        {"w": "Cake", "m": "Bánh ngọt", "e": "She baked a birthday cake."},
+        {"w": "Cookie", "m": "Bánh quy", "e": "The kids ate all the cookies."},
+        {"w": "Ice cream", "m": "Kem", "e": "I want chocolate ice cream."},
+        {"w": "Chocolate", "m": "Sô cô la", "e": "This chocolate is very sweet."},
+        {"w": "Candy", "m": "Kẹo", "e": "Too much candy is bad for teeth."},
+        {"w": "Pie", "m": "Bánh nướng nhân", "e": "Apple pie smells wonderful."},
+        {"w": "Donut", "m": "Bánh vòng", "e": "He bought a box of donuts."},
+        {"w": "Popcorn", "m": "Bỏng ngô", "e": "We ate popcorn at the cinema."},
+        {"w": "Pudding", "m": "Bánh pudding", "e": "The pudding is creamy."},
+        {"w": "Chips", "m": "Khoai tây chiên giòn", "e": "A bag of chips, please."}
+      ]
+    },
+    {
+      "name": "Breakfast Foods",
+      "category": "Food",
+      "words": [
+        {"w": "Bread", "m": "Bánh mì", "e": "I had bread with butter."},
+        {"w": "Egg", "m": "Trứng", "e": "She fried two eggs."},
+        {"w": "Cereal", "m": "Ngũ cốc", "e": "Kids love cereal with milk."},
+        {"w": "Toast", "m": "Bánh mì nướng", "e": "I made toast for breakfast."},
+        {"w": "Butter", "m": "Bơ", "e": "Spread butter on the bread."},
+        {"w": "Jam", "m": "Mứt", "e": "Strawberry jam is sweet."},
+        {"w": "Pancake", "m": "Bánh kếp", "e": "We had pancakes with syrup."},
+        {"w": "Bacon", "m": "Thịt xông khói", "e": "Bacon and eggs is classic."},
+        {"w": "Sausage", "m": "Xúc xích", "e": "He grilled some sausages."},
+        {"w": "Yogurt", "m": "Sữa chua", "e": "I eat yogurt every morning."}
+      ]
+    },
+    {
+      "name": "Dairy Products",
+      "category": "Food",
+      "words": [
+        {"w": "Cheese", "m": "Phô mai", "e": "I like cheese on my pizza."},
+        {"w": "Cream", "m": "Kem (sữa)", "e": "Add cream to the coffee."},
+        {"w": "Milk", "m": "Sữa", "e": "Fresh milk tastes great."},
+        {"w": "Butter", "m": "Bơ", "e": "The butter is in the fridge."},
+        {"w": "Yogurt", "m": "Sữa chua", "e": "Greek yogurt is thick."},
+        {"w": "Ice cream", "m": "Kem", "e": "Vanilla ice cream is classic."},
+        {"w": "Sour cream", "m": "Kem chua", "e": "Put sour cream on the soup."},
+        {"w": "Condensed milk", "m": "Sữa đặc", "e": "Vietnamese coffee uses condensed milk."},
+        {"w": "Cheddar", "m": "Phô mai cheddar", "e": "Cheddar has a sharp taste."},
+        {"w": "Whipped cream", "m": "Kem tươi đánh bông", "e": "The cake has whipped cream."}
+      ]
+    },
+    {
+      "name": "At the Airport",
+      "category": "Travel",
+      "words": [
+        {"w": "Boarding pass", "m": "Thẻ lên máy bay", "e": "Please show your boarding pass."},
+        {"w": "Departure", "m": "Sự khởi hành", "e": "The departure is delayed."},
+        {"w": "Arrival", "m": "Sự đến", "e": "Check the arrival time."},
+        {"w": "Luggage", "m": "Hành lý", "e": "My luggage is too heavy."},
+        {"w": "Customs", "m": "Hải quan", "e": "We went through customs."},
+        {"w": "Passport", "m": "Hộ chiếu", "e": "Don't forget your passport."},
+        {"w": "Gate", "m": "Cửa ra máy bay", "e": "Go to gate number five."},
+        {"w": "Flight", "m": "Chuyến bay", "e": "My flight leaves at noon."},
+        {"w": "Check-in", "m": "Làm thủ tục", "e": "Check-in starts two hours early."},
+        {"w": "Terminal", "m": "Nhà ga sân bay", "e": "Our gate is in terminal two."}
+      ]
+    },
+    {
+      "name": "At the Hotel",
+      "category": "Travel",
+      "words": [
+        {"w": "Reception", "m": "Quầy lễ tân", "e": "Ask the reception for help."},
+        {"w": "Reservation", "m": "Sự đặt phòng", "e": "I have a reservation."},
+        {"w": "Check out", "m": "Trả phòng", "e": "Check out is at noon."},
+        {"w": "Single room", "m": "Phòng đơn", "e": "I booked a single room."},
+        {"w": "Double room", "m": "Phòng đôi", "e": "We need a double room."},
+        {"w": "Key card", "m": "Thẻ khóa phòng", "e": "Here is your key card."},
+        {"w": "Lobby", "m": "Sảnh", "e": "Meet me in the lobby."},
+        {"w": "Room service", "m": "Dịch vụ phòng", "e": "We ordered room service."},
+        {"w": "Booking", "m": "Việc đặt chỗ", "e": "My booking is confirmed."},
+        {"w": "Vacancy", "m": "Phòng trống", "e": "The hotel has no vacancy."}
+      ]
+    },
+    {
+      "name": "Means of Transport",
+      "category": "Travel",
+      "words": [
+        {"w": "Car", "m": "Ô tô", "e": "We travel by car."},
+        {"w": "Bus", "m": "Xe buýt", "e": "I take the bus to school."},
+        {"w": "Train", "m": "Tàu hỏa", "e": "The train is fast and cheap."},
+        {"w": "Plane", "m": "Máy bay", "e": "Flying by plane saves time."},
+        {"w": "Bicycle", "m": "Xe đạp", "e": "She rides a bicycle to work."},
+        {"w": "Motorbike", "m": "Xe máy", "e": "Motorbikes are common in Vietnam."},
+        {"w": "Taxi", "m": "Taxi", "e": "Let's take a taxi."},
+        {"w": "Boat", "m": "Thuyền", "e": "We crossed the river by boat."},
+        {"w": "Ship", "m": "Tàu thủy", "e": "The ship sails tomorrow."},
+        {"w": "Subway", "m": "Tàu điện ngầm", "e": "The subway is very crowded."}
+      ]
+    },
+    {
+      "name": "Directions",
+      "category": "Travel",
+      "words": [
+        {"w": "Left", "m": "Trái", "e": "Turn left at the corner."},
+        {"w": "Right", "m": "Phải", "e": "The bank is on your right."},
+        {"w": "Straight", "m": "Thẳng", "e": "Go straight ahead."},
+        {"w": "Turn", "m": "Rẽ, quay", "e": "Turn right at the lights."},
+        {"w": "Corner", "m": "Góc", "e": "The shop is on the corner."},
+        {"w": "Crossroads", "m": "Ngã tư", "e": "Stop at the crossroads."},
+        {"w": "Opposite", "m": "Đối diện", "e": "It's opposite the station."},
+        {"w": "Near", "m": "Gần", "e": "The park is near my house."},
+        {"w": "Far", "m": "Xa", "e": "The airport is far away."},
+        {"w": "Between", "m": "Ở giữa", "e": "It's between the bank and the cafe."}
+      ]
+    },
+    {
+      "name": "Tourist Activities",
+      "category": "Travel",
+      "words": [
+        {"w": "Sightseeing", "m": "Tham quan", "e": "We went sightseeing all day."},
+        {"w": "Souvenir", "m": "Quà lưu niệm", "e": "I bought a souvenir."},
+        {"w": "Tour guide", "m": "Hướng dẫn viên", "e": "Our tour guide was funny."},
+        {"w": "Museum", "m": "Bảo tàng", "e": "The museum is free on Sundays."},
+        {"w": "Beach", "m": "Bãi biển", "e": "We relaxed on the beach."},
+        {"w": "Map", "m": "Bản đồ", "e": "Use the map to find the way."},
+        {"w": "Camera", "m": "Máy ảnh", "e": "Don't forget your camera."},
+        {"w": "Landmark", "m": "Địa danh nổi tiếng", "e": "We visited a famous landmark."},
+        {"w": "Backpack", "m": "Ba lô", "e": "He carries a heavy backpack."},
+        {"w": "Itinerary", "m": "Lịch trình", "e": "Check the travel itinerary."}
+      ]
+    },
+    {
+      "name": "Countries",
+      "category": "Travel",
+      "words": [
+        {"w": "Vietnam", "m": "Việt Nam", "e": "Vietnam has beautiful beaches."},
+        {"w": "Japan", "m": "Nhật Bản", "e": "Japan is famous for sushi."},
+        {"w": "France", "m": "Pháp", "e": "France is known for wine."},
+        {"w": "America", "m": "Mỹ", "e": "America is a large country."},
+        {"w": "England", "m": "Anh", "e": "It often rains in England."},
+        {"w": "China", "m": "Trung Quốc", "e": "China has a long history."},
+        {"w": "Korea", "m": "Hàn Quốc", "e": "Korea is famous for K-pop."},
+        {"w": "Germany", "m": "Đức", "e": "Germany makes great cars."},
+        {"w": "Italy", "m": "Ý", "e": "Italy is the home of pizza."},
+        {"w": "Australia", "m": "Úc", "e": "Australia has unique animals."}
+      ]
+    },
+    {
+      "name": "Nationalities",
+      "category": "Travel",
+      "words": [
+        {"w": "Vietnamese", "m": "Người Việt", "e": "She is Vietnamese."},
+        {"w": "Japanese", "m": "Người Nhật", "e": "He speaks Japanese well."},
+        {"w": "French", "m": "Người Pháp", "e": "The French love cheese."},
+        {"w": "American", "m": "Người Mỹ", "e": "My teacher is American."},
+        {"w": "British", "m": "Người Anh", "e": "He has a British accent."},
+        {"w": "Chinese", "m": "Người Trung Quốc", "e": "Many Chinese tourists visit here."},
+        {"w": "Korean", "m": "Người Hàn", "e": "Korean food is spicy."},
+        {"w": "German", "m": "Người Đức", "e": "Her husband is German."},
+        {"w": "Italian", "m": "Người Ý", "e": "Italian people are friendly."},
+        {"w": "Australian", "m": "Người Úc", "e": "An Australian won the race."}
+      ]
+    },
+    {
+      "name": "Travel Documents",
+      "category": "Travel",
+      "words": [
+        {"w": "Visa", "m": "Thị thực", "e": "I need a visa to travel."},
+        {"w": "Passport", "m": "Hộ chiếu", "e": "My passport expires soon."},
+        {"w": "Ticket", "m": "Vé", "e": "Keep your ticket safe."},
+        {"w": "Insurance", "m": "Bảo hiểm", "e": "Buy travel insurance."},
+        {"w": "ID card", "m": "Chứng minh thư", "e": "Show your ID card."},
+        {"w": "Boarding pass", "m": "Thẻ lên máy bay", "e": "Print your boarding pass."},
+        {"w": "Permit", "m": "Giấy phép", "e": "You need a permit to enter."},
+        {"w": "Certificate", "m": "Giấy chứng nhận", "e": "Bring your vaccine certificate."},
+        {"w": "Form", "m": "Mẫu đơn", "e": "Fill in this form."},
+        {"w": "Stamp", "m": "Con dấu", "e": "The officer put a stamp in my passport."}
+      ]
+    },
+    {
+      "name": "At the Train Station",
+      "category": "Travel",
+      "words": [
+        {"w": "Platform", "m": "Sân ga", "e": "The train leaves from platform two."},
+        {"w": "Ticket office", "m": "Phòng vé", "e": "Buy tickets at the ticket office."},
+        {"w": "Timetable", "m": "Thời gian biểu", "e": "Check the timetable."},
+        {"w": "Delay", "m": "Sự trì hoãn", "e": "There is a long delay."},
+        {"w": "Passenger", "m": "Hành khách", "e": "The passengers are waiting."},
+        {"w": "Carriage", "m": "Toa tàu", "e": "Our seats are in carriage five."},
+        {"w": "Conductor", "m": "Người soát vé", "e": "The conductor checked our tickets."},
+        {"w": "Track", "m": "Đường ray", "e": "Don't walk on the track."},
+        {"w": "Return ticket", "m": "Vé khứ hồi", "e": "I bought a return ticket."},
+        {"w": "One-way ticket", "m": "Vé một chiều", "e": "A one-way ticket is cheaper."}
+      ]
+    },
+    {
+      "name": "Camping and Outdoors",
+      "category": "Travel",
+      "words": [
+        {"w": "Tent", "m": "Lều", "e": "We set up the tent quickly."},
+        {"w": "Campfire", "m": "Lửa trại", "e": "We sang around the campfire."},
+        {"w": "Sleeping bag", "m": "Túi ngủ", "e": "The sleeping bag is warm."},
+        {"w": "Flashlight", "m": "Đèn pin", "e": "Bring a flashlight at night."},
+        {"w": "Hiking", "m": "Đi bộ đường dài", "e": "We went hiking in the mountains."},
+        {"w": "Compass", "m": "La bàn", "e": "Use a compass to find north."},
+        {"w": "Backpack", "m": "Ba lô", "e": "Pack your backpack lightly."},
+        {"w": "Trail", "m": "Đường mòn", "e": "Follow the mountain trail."},
+        {"w": "Lake", "m": "Hồ", "e": "We swam in the lake."},
+        {"w": "Camp", "m": "Trại, cắm trại", "e": "We made camp near the river."}
+      ]
+    },
+    {
+      "name": "Jobs and Professions",
+      "category": "Business",
+      "words": [
+        {"w": "Doctor", "m": "Bác sĩ", "e": "The doctor examined the patient."},
+        {"w": "Teacher", "m": "Giáo viên", "e": "My teacher is very kind."},
+        {"w": "Engineer", "m": "Kỹ sư", "e": "He works as an engineer."},
+        {"w": "Lawyer", "m": "Luật sư", "e": "The lawyer won the case."},
+        {"w": "Nurse", "m": "Y tá", "e": "The nurse helped the old man."},
+        {"w": "Farmer", "m": "Nông dân", "e": "The farmer grows rice."},
+        {"w": "Chef", "m": "Đầu bếp", "e": "The chef prepared a fine meal."},
+        {"w": "Accountant", "m": "Kế toán", "e": "An accountant manages money."},
+        {"w": "Pilot", "m": "Phi công", "e": "The pilot flew the plane safely."},
+        {"w": "Architect", "m": "Kiến trúc sư", "e": "The architect designed the house."}
+      ]
+    },
+    {
+      "name": "In the Office",
+      "category": "Business",
+      "words": [
+        {"w": "Desk", "m": "Bàn làm việc", "e": "My desk is full of papers."},
+        {"w": "Computer", "m": "Máy tính", "e": "I work on a computer."},
+        {"w": "Printer", "m": "Máy in", "e": "The printer is out of ink."},
+        {"w": "Document", "m": "Tài liệu", "e": "Sign this document, please."},
+        {"w": "Colleague", "m": "Đồng nghiệp", "e": "My colleagues are helpful."},
+        {"w": "Manager", "m": "Quản lý", "e": "The manager held a meeting."},
+        {"w": "Schedule", "m": "Lịch trình", "e": "Check your schedule."},
+        {"w": "Report", "m": "Báo cáo", "e": "Finish the report by Friday."},
+        {"w": "Folder", "m": "Thư mục, bìa", "e": "Keep the files in this folder."},
+        {"w": "Stapler", "m": "Dập ghim", "e": "Pass me the stapler."}
+      ]
+    },
+    {
+      "name": "Business Meetings",
+      "category": "Business",
+      "words": [
+        {"w": "Agenda", "m": "Chương trình nghị sự", "e": "What's on the agenda?"},
+        {"w": "Deadline", "m": "Hạn chót", "e": "We must meet the deadline."},
+        {"w": "Negotiate", "m": "Đàm phán", "e": "They negotiated a deal."},
+        {"w": "Presentation", "m": "Bài thuyết trình", "e": "She gave a great presentation."},
+        {"w": "Proposal", "m": "Đề xuất", "e": "We reviewed the proposal."},
+        {"w": "Minutes", "m": "Biên bản họp", "e": "Please take the minutes."},
+        {"w": "Conference", "m": "Hội nghị", "e": "The conference lasts two days."},
+        {"w": "Decision", "m": "Quyết định", "e": "We made a final decision."},
+        {"w": "Goal", "m": "Mục tiêu", "e": "Our goal is to grow sales."},
+        {"w": "Strategy", "m": "Chiến lược", "e": "We need a new strategy."}
+      ]
+    },
+    {
+      "name": "Money and Banking",
+      "category": "Business",
+      "words": [
+        {"w": "Money", "m": "Tiền", "e": "He saves money every month."},
+        {"w": "Cash", "m": "Tiền mặt", "e": "I paid in cash."},
+        {"w": "Bank", "m": "Ngân hàng", "e": "The bank opens at nine."},
+        {"w": "Account", "m": "Tài khoản", "e": "I opened a bank account."},
+        {"w": "Loan", "m": "Khoản vay", "e": "They took out a loan."},
+        {"w": "Interest", "m": "Lãi suất", "e": "The interest rate is high."},
+        {"w": "Salary", "m": "Lương", "e": "Her salary increased this year."},
+        {"w": "Budget", "m": "Ngân sách", "e": "Stick to your budget."},
+        {"w": "Currency", "m": "Tiền tệ", "e": "The dollar is a strong currency."},
+        {"w": "Invest", "m": "Đầu tư", "e": "They invest in real estate."}
+      ]
+    },
+    {
+      "name": "Job Interview",
+      "category": "Business",
+      "words": [
+        {"w": "Resume", "m": "Sơ yếu lý lịch", "e": "Send me your resume."},
+        {"w": "Candidate", "m": "Ứng viên", "e": "She is a strong candidate."},
+        {"w": "Experience", "m": "Kinh nghiệm", "e": "He has ten years of experience."},
+        {"w": "Skill", "m": "Kỹ năng", "e": "Communication is a key skill."},
+        {"w": "Qualification", "m": "Bằng cấp", "e": "List your qualifications."},
+        {"w": "Apply", "m": "Nộp đơn", "e": "I applied for the job."},
+        {"w": "Position", "m": "Vị trí công việc", "e": "She got the manager position."},
+        {"w": "Hire", "m": "Tuyển dụng", "e": "The company will hire ten people."},
+        {"w": "Reference", "m": "Người tham chiếu", "e": "Can you give a reference?"},
+        {"w": "Salary expectation", "m": "Mức lương mong muốn", "e": "What is your salary expectation?"}
+      ]
+    },
+    {
+      "name": "Company Departments",
+      "category": "Business",
+      "words": [
+        {"w": "Marketing", "m": "Tiếp thị", "e": "She works in marketing."},
+        {"w": "Sales", "m": "Kinh doanh, bán hàng", "e": "The sales team hit its target."},
+        {"w": "Finance", "m": "Tài chính", "e": "Finance handles the budget."},
+        {"w": "Human resources", "m": "Nhân sự", "e": "Human resources hired her."},
+        {"w": "Production", "m": "Sản xuất", "e": "Production runs all day."},
+        {"w": "Research", "m": "Nghiên cứu", "e": "Research develops new products."},
+        {"w": "Customer service", "m": "Chăm sóc khách hàng", "e": "Customer service is helpful."},
+        {"w": "Legal", "m": "Pháp lý", "e": "The legal team reviewed the contract."},
+        {"w": "Logistics", "m": "Hậu cần", "e": "Logistics manages shipping."},
+        {"w": "Administration", "m": "Hành chính", "e": "Administration handles paperwork."}
+      ]
+    },
+    {
+      "name": "Marketing and Sales",
+      "category": "Business",
+      "words": [
+        {"w": "Customer", "m": "Khách hàng", "e": "The customer is always right."},
+        {"w": "Product", "m": "Sản phẩm", "e": "This product sells well."},
+        {"w": "Brand", "m": "Thương hiệu", "e": "They built a strong brand."},
+        {"w": "Advertise", "m": "Quảng cáo", "e": "They advertise on TV."},
+        {"w": "Discount", "m": "Giảm giá", "e": "There is a big discount today."},
+        {"w": "Promotion", "m": "Khuyến mãi", "e": "The promotion ends tomorrow."},
+        {"w": "Target", "m": "Mục tiêu", "e": "Young people are the target."},
+        {"w": "Profit", "m": "Lợi nhuận", "e": "The company made a profit."},
+        {"w": "Campaign", "m": "Chiến dịch", "e": "The campaign was a success."},
+        {"w": "Market", "m": "Thị trường", "e": "We entered a new market."}
+      ]
+    },
+    {
+      "name": "Workplace Verbs",
+      "category": "Business",
+      "words": [
+        {"w": "Manage", "m": "Quản lý", "e": "She manages a small team."},
+        {"w": "Organize", "m": "Tổ chức", "e": "Please organize the files."},
+        {"w": "Plan", "m": "Lên kế hoạch", "e": "We plan the project together."},
+        {"w": "Discuss", "m": "Thảo luận", "e": "Let's discuss the budget."},
+        {"w": "Achieve", "m": "Đạt được", "e": "We achieved our goal."},
+        {"w": "Handle", "m": "Xử lý", "e": "He handles customer complaints."},
+        {"w": "Improve", "m": "Cải thiện", "e": "We must improve quality."},
+        {"w": "Cooperate", "m": "Hợp tác", "e": "The teams cooperate well."},
+        {"w": "Complete", "m": "Hoàn thành", "e": "Complete the task on time."},
+        {"w": "Schedule", "m": "Sắp lịch", "e": "Schedule a meeting for Monday."}
+      ]
+    },
+    {
+      "name": "Email and Communication",
+      "category": "Business",
+      "words": [
+        {"w": "Email", "m": "Thư điện tử", "e": "I sent you an email."},
+        {"w": "Attachment", "m": "Tệp đính kèm", "e": "Please see the attachment."},
+        {"w": "Reply", "m": "Trả lời", "e": "I will reply soon."},
+        {"w": "Forward", "m": "Chuyển tiếp", "e": "Forward the email to her."},
+        {"w": "Subject", "m": "Tiêu đề", "e": "Write a clear subject."},
+        {"w": "Inbox", "m": "Hộp thư đến", "e": "My inbox is full."},
+        {"w": "Contact", "m": "Liên hệ", "e": "Contact me anytime."},
+        {"w": "Message", "m": "Tin nhắn", "e": "I left you a message."},
+        {"w": "Sincerely", "m": "Trân trọng", "e": "Sincerely, John Smith."},
+        {"w": "Confirm", "m": "Xác nhận", "e": "Please confirm the meeting."}
+      ]
+    },
+    {
+      "name": "Career and Promotion",
+      "category": "Business",
+      "words": [
+        {"w": "Career", "m": "Sự nghiệp", "e": "She has a successful career."},
+        {"w": "Promotion", "m": "Sự thăng chức", "e": "He got a promotion."},
+        {"w": "Raise", "m": "Tăng lương", "e": "I asked for a raise."},
+        {"w": "Retire", "m": "Nghỉ hưu", "e": "My father will retire next year."},
+        {"w": "Resign", "m": "Từ chức", "e": "She decided to resign."},
+        {"w": "Employee", "m": "Nhân viên", "e": "The employees work hard."},
+        {"w": "Employer", "m": "Người sử dụng lao động", "e": "A good employer pays fairly."},
+        {"w": "Contract", "m": "Hợp đồng", "e": "I signed a one-year contract."},
+        {"w": "Overtime", "m": "Làm thêm giờ", "e": "He works overtime often."},
+        {"w": "Benefit", "m": "Phúc lợi", "e": "The job has great benefits."}
+      ]
+    },
+    {
+      "name": "School Subjects",
+      "category": "Education",
+      "words": [
+        {"w": "Math", "m": "Toán học", "e": "Math is my favorite subject."},
+        {"w": "Science", "m": "Khoa học", "e": "We do experiments in science."},
+        {"w": "History", "m": "Lịch sử", "e": "History teaches us about the past."},
+        {"w": "Geography", "m": "Địa lý", "e": "Geography studies the Earth."},
+        {"w": "Literature", "m": "Văn học", "e": "She loves English literature."},
+        {"w": "Biology", "m": "Sinh học", "e": "Biology is the study of life."},
+        {"w": "Chemistry", "m": "Hóa học", "e": "Chemistry can be dangerous."},
+        {"w": "Physics", "m": "Vật lý", "e": "Physics explains how things move."},
+        {"w": "Art", "m": "Mỹ thuật", "e": "Art class is fun."},
+        {"w": "Music", "m": "Âm nhạc", "e": "We sing in music class."}
+      ]
+    },
+    {
+      "name": "Classroom Objects",
+      "category": "Education",
+      "words": [
+        {"w": "Blackboard", "m": "Bảng đen", "e": "The teacher writes on the blackboard."},
+        {"w": "Chalk", "m": "Phấn", "e": "She needs a piece of chalk."},
+        {"w": "Desk", "m": "Bàn học", "e": "Sit at your desk."},
+        {"w": "Notebook", "m": "Vở", "e": "Write it in your notebook."},
+        {"w": "Textbook", "m": "Sách giáo khoa", "e": "Open your textbook to page ten."},
+        {"w": "Pencil", "m": "Bút chì", "e": "Draw with a pencil."},
+        {"w": "Eraser", "m": "Cục tẩy", "e": "Use an eraser to fix it."},
+        {"w": "Ruler", "m": "Thước kẻ", "e": "Measure the line with a ruler."},
+        {"w": "Backpack", "m": "Cặp sách", "e": "His backpack is heavy."},
+        {"w": "Projector", "m": "Máy chiếu", "e": "The projector shows the slides."}
+      ]
+    },
+    {
+      "name": "In the Library",
+      "category": "Education",
+      "words": [
+        {"w": "Book", "m": "Sách", "e": "I borrowed three books."},
+        {"w": "Shelf", "m": "Kệ sách", "e": "The novels are on that shelf."},
+        {"w": "Borrow", "m": "Mượn", "e": "Can I borrow this book?"},
+        {"w": "Return", "m": "Trả", "e": "Return the book by Friday."},
+        {"w": "Librarian", "m": "Thủ thư", "e": "The librarian helped me."},
+        {"w": "Quiet", "m": "Yên lặng", "e": "Please be quiet in the library."},
+        {"w": "Dictionary", "m": "Từ điển", "e": "Look it up in the dictionary."},
+        {"w": "Novel", "m": "Tiểu thuyết", "e": "She wrote a famous novel."},
+        {"w": "Magazine", "m": "Tạp chí", "e": "He read a sports magazine."},
+        {"w": "Reading room", "m": "Phòng đọc", "e": "Study in the reading room."}
+      ]
+    },
+    {
+      "name": "Exams and Grades",
+      "category": "Education",
+      "words": [
+        {"w": "Exam", "m": "Kỳ thi", "e": "The exam is next week."},
+        {"w": "Test", "m": "Bài kiểm tra", "e": "We had a math test."},
+        {"w": "Grade", "m": "Điểm số", "e": "She got a high grade."},
+        {"w": "Pass", "m": "Đỗ, vượt qua", "e": "He passed the exam."},
+        {"w": "Fail", "m": "Trượt", "e": "Don't be afraid to fail."},
+        {"w": "Score", "m": "Số điểm", "e": "My score was eighty."},
+        {"w": "Result", "m": "Kết quả", "e": "The results come out tomorrow."},
+        {"w": "Cheat", "m": "Gian lận", "e": "Never cheat on a test."},
+        {"w": "Revise", "m": "Ôn tập", "e": "I revise before exams."},
+        {"w": "Certificate", "m": "Chứng chỉ", "e": "She earned a certificate."}
+      ]
+    },
+    {
+      "name": "University Life",
+      "category": "Education",
+      "words": [
+        {"w": "Student", "m": "Sinh viên", "e": "She is a hard-working student."},
+        {"w": "Lecture", "m": "Bài giảng", "e": "The lecture was interesting."},
+        {"w": "Professor", "m": "Giáo sư", "e": "The professor is famous."},
+        {"w": "Campus", "m": "Khuôn viên trường", "e": "The campus is very green."},
+        {"w": "Degree", "m": "Bằng cấp", "e": "He earned a degree in law."},
+        {"w": "Major", "m": "Chuyên ngành", "e": "Her major is economics."},
+        {"w": "Scholarship", "m": "Học bổng", "e": "She won a scholarship."},
+        {"w": "Dormitory", "m": "Ký túc xá", "e": "He lives in a dormitory."},
+        {"w": "Graduate", "m": "Tốt nghiệp", "e": "They graduate in June."},
+        {"w": "Semester", "m": "Học kỳ", "e": "The new semester starts soon."}
+      ]
+    },
+    {
+      "name": "Learning Verbs",
+      "category": "Education",
+      "words": [
+        {"w": "Study", "m": "Học", "e": "I study English every day."},
+        {"w": "Learn", "m": "Học hỏi", "e": "Children learn quickly."},
+        {"w": "Teach", "m": "Dạy", "e": "She teaches at a school."},
+        {"w": "Read", "m": "Đọc", "e": "He reads many books."},
+        {"w": "Write", "m": "Viết", "e": "Write your name here."},
+        {"w": "Memorize", "m": "Ghi nhớ", "e": "Memorize these words."},
+        {"w": "Understand", "m": "Hiểu", "e": "I understand the lesson."},
+        {"w": "Explain", "m": "Giải thích", "e": "Please explain it again."},
+        {"w": "Practice", "m": "Luyện tập", "e": "Practice makes perfect."},
+        {"w": "Review", "m": "Xem lại", "e": "Review your notes tonight."}
+      ]
+    },
+    {
+      "name": "Stationery",
+      "category": "Education",
+      "words": [
+        {"w": "Pen", "m": "Bút mực", "e": "Sign here with a pen."},
+        {"w": "Pencil", "m": "Bút chì", "e": "Draw with a pencil."},
+        {"w": "Marker", "m": "Bút dạ", "e": "Use a marker on the board."},
+        {"w": "Glue", "m": "Keo dán", "e": "Stick the paper with glue."},
+        {"w": "Scissors", "m": "Kéo", "e": "Cut it with scissors."},
+        {"w": "Tape", "m": "Băng dính", "e": "Fix it with tape."},
+        {"w": "Paper", "m": "Giấy", "e": "I need a sheet of paper."},
+        {"w": "Folder", "m": "Bìa hồ sơ", "e": "Keep the notes in a folder."},
+        {"w": "Highlighter", "m": "Bút dạ quang", "e": "Mark it with a highlighter."},
+        {"w": "Calculator", "m": "Máy tính bỏ túi", "e": "Use a calculator for math."}
+      ]
+    },
+    {
+      "name": "Science Lab",
+      "category": "Education",
+      "words": [
+        {"w": "Experiment", "m": "Thí nghiệm", "e": "We did a science experiment."},
+        {"w": "Microscope", "m": "Kính hiển vi", "e": "Look through the microscope."},
+        {"w": "Test tube", "m": "Ống nghiệm", "e": "Pour it into the test tube."},
+        {"w": "Chemical", "m": "Hóa chất", "e": "Handle chemicals carefully."},
+        {"w": "Magnet", "m": "Nam châm", "e": "A magnet attracts iron."},
+        {"w": "Liquid", "m": "Chất lỏng", "e": "Water is a liquid."},
+        {"w": "Gas", "m": "Chất khí", "e": "Oxygen is a gas."},
+        {"w": "Solid", "m": "Chất rắn", "e": "Ice is a solid."},
+        {"w": "Reaction", "m": "Phản ứng", "e": "The reaction was fast."},
+        {"w": "Measure", "m": "Đo lường", "e": "Measure the temperature."}
+      ]
+    },
+    {
+      "name": "Languages",
+      "category": "Education",
+      "words": [
+        {"w": "English", "m": "Tiếng Anh", "e": "English is spoken worldwide."},
+        {"w": "Grammar", "m": "Ngữ pháp", "e": "Grammar can be tricky."},
+        {"w": "Vocabulary", "m": "Từ vựng", "e": "Build your vocabulary daily."},
+        {"w": "Pronunciation", "m": "Phát âm", "e": "Her pronunciation is clear."},
+        {"w": "Accent", "m": "Giọng điệu", "e": "He has a strong accent."},
+        {"w": "Translate", "m": "Dịch", "e": "Can you translate this?"},
+        {"w": "Fluent", "m": "Trôi chảy", "e": "She is fluent in French."},
+        {"w": "Sentence", "m": "Câu", "e": "Write a full sentence."},
+        {"w": "Word", "m": "Từ", "e": "What does this word mean?"},
+        {"w": "Speak", "m": "Nói", "e": "I want to speak English well."}
+      ]
+    },
+    {
+      "name": "Reading and Writing",
+      "category": "Education",
+      "words": [
+        {"w": "Paragraph", "m": "Đoạn văn", "e": "Write a short paragraph."},
+        {"w": "Title", "m": "Tiêu đề", "e": "Give your essay a title."},
+        {"w": "Author", "m": "Tác giả", "e": "Who is the author?"},
+        {"w": "Chapter", "m": "Chương", "e": "Read the first chapter."},
+        {"w": "Page", "m": "Trang", "e": "Turn to page twenty."},
+        {"w": "Essay", "m": "Bài luận", "e": "I wrote an essay about travel."},
+        {"w": "Story", "m": "Câu chuyện", "e": "Tell me a bedtime story."},
+        {"w": "Note", "m": "Ghi chú", "e": "Take notes during the lecture."},
+        {"w": "Summary", "m": "Bản tóm tắt", "e": "Write a summary of the text."},
+        {"w": "Topic", "m": "Chủ đề", "e": "Choose an interesting topic."}
+      ]
+    },
+    {
+      "name": "Body Health",
+      "category": "Health",
+      "words": [
+        {"w": "Health", "m": "Sức khỏe", "e": "Good health is important."},
+        {"w": "Heart", "m": "Tim", "e": "Exercise is good for the heart."},
+        {"w": "Brain", "m": "Não", "e": "Reading exercises the brain."},
+        {"w": "Lung", "m": "Phổi", "e": "Smoking harms the lungs."},
+        {"w": "Stomach", "m": "Dạ dày", "e": "My stomach hurts."},
+        {"w": "Bone", "m": "Xương", "e": "Milk makes bones strong."},
+        {"w": "Muscle", "m": "Cơ bắp", "e": "He has strong muscles."},
+        {"w": "Blood", "m": "Máu", "e": "She donated blood today."},
+        {"w": "Skin", "m": "Da", "e": "Protect your skin from the sun."},
+        {"w": "Breath", "m": "Hơi thở", "e": "Take a deep breath."}
+      ]
+    },
+    {
+      "name": "Illnesses and Symptoms",
+      "category": "Health",
+      "words": [
+        {"w": "Fever", "m": "Sốt", "e": "She has a high fever."},
+        {"w": "Cough", "m": "Ho", "e": "He has a bad cough."},
+        {"w": "Headache", "m": "Đau đầu", "e": "I have a headache."},
+        {"w": "Cold", "m": "Cảm lạnh", "e": "I caught a cold."},
+        {"w": "Flu", "m": "Cúm", "e": "The flu spreads quickly."},
+        {"w": "Pain", "m": "Đau", "e": "I feel pain in my back."},
+        {"w": "Sore throat", "m": "Đau họng", "e": "A sore throat is annoying."},
+        {"w": "Dizzy", "m": "Chóng mặt", "e": "I feel dizzy."},
+        {"w": "Allergy", "m": "Dị ứng", "e": "She has a food allergy."},
+        {"w": "Injury", "m": "Chấn thương", "e": "He has a knee injury."}
+      ]
+    },
+    {
+      "name": "At the Doctor",
+      "category": "Health",
+      "words": [
+        {"w": "Appointment", "m": "Cuộc hẹn", "e": "I have a doctor's appointment."},
+        {"w": "Patient", "m": "Bệnh nhân", "e": "The patient feels better."},
+        {"w": "Symptom", "m": "Triệu chứng", "e": "Describe your symptoms."},
+        {"w": "Diagnose", "m": "Chẩn đoán", "e": "The doctor diagnosed the flu."},
+        {"w": "Treatment", "m": "Điều trị", "e": "The treatment was successful."},
+        {"w": "Prescription", "m": "Đơn thuốc", "e": "Here is your prescription."},
+        {"w": "Examine", "m": "Khám", "e": "The doctor examined me."},
+        {"w": "Recover", "m": "Hồi phục", "e": "She recovered quickly."},
+        {"w": "Checkup", "m": "Khám sức khỏe", "e": "Get a yearly checkup."},
+        {"w": "Advice", "m": "Lời khuyên", "e": "Follow the doctor's advice."}
+      ]
+    },
+    {
+      "name": "At the Hospital",
+      "category": "Health",
+      "words": [
+        {"w": "Hospital", "m": "Bệnh viện", "e": "He was taken to the hospital."},
+        {"w": "Surgery", "m": "Phẫu thuật", "e": "She had surgery yesterday."},
+        {"w": "Ambulance", "m": "Xe cứu thương", "e": "Call an ambulance now."},
+        {"w": "Emergency", "m": "Cấp cứu", "e": "Go to the emergency room."},
+        {"w": "Operation", "m": "Ca mổ", "e": "The operation took two hours."},
+        {"w": "Ward", "m": "Khu, phòng bệnh", "e": "He is in the children's ward."},
+        {"w": "Surgeon", "m": "Bác sĩ phẫu thuật", "e": "The surgeon is very skilled."},
+        {"w": "Wheelchair", "m": "Xe lăn", "e": "She uses a wheelchair."},
+        {"w": "Injection", "m": "Tiêm", "e": "The nurse gave me an injection."},
+        {"w": "Recovery", "m": "Sự hồi phục", "e": "His recovery was fast."}
+      ]
+    },
+    {
+      "name": "Medicine and Pharmacy",
+      "category": "Health",
+      "words": [
+        {"w": "Medicine", "m": "Thuốc", "e": "Take your medicine after meals."},
+        {"w": "Pharmacy", "m": "Hiệu thuốc", "e": "The pharmacy is open late."},
+        {"w": "Pill", "m": "Viên thuốc", "e": "Take one pill a day."},
+        {"w": "Tablet", "m": "Viên nén", "e": "Swallow the tablet with water."},
+        {"w": "Vitamin", "m": "Vitamin", "e": "Oranges are full of vitamin C."},
+        {"w": "Painkiller", "m": "Thuốc giảm đau", "e": "She took a painkiller."},
+        {"w": "Bandage", "m": "Băng gạc", "e": "Put a bandage on the cut."},
+        {"w": "Dose", "m": "Liều lượng", "e": "Don't exceed the dose."},
+        {"w": "Antibiotic", "m": "Kháng sinh", "e": "Antibiotics fight infections."},
+        {"w": "Vaccine", "m": "Vắc xin", "e": "The vaccine prevents disease."}
+      ]
+    },
+    {
+      "name": "Fitness and Exercise",
+      "category": "Health",
+      "words": [
+        {"w": "Exercise", "m": "Tập thể dục", "e": "Exercise keeps you healthy."},
+        {"w": "Gym", "m": "Phòng tập", "e": "I go to the gym daily."},
+        {"w": "Run", "m": "Chạy", "e": "She runs every morning."},
+        {"w": "Stretch", "m": "Giãn cơ", "e": "Stretch before you run."},
+        {"w": "Workout", "m": "Buổi tập luyện", "e": "That was a hard workout."},
+        {"w": "Muscle", "m": "Cơ bắp", "e": "Lifting builds muscle."},
+        {"w": "Yoga", "m": "Yoga", "e": "Yoga reduces stress."},
+        {"w": "Jog", "m": "Chạy bộ nhẹ", "e": "We jog in the park."},
+        {"w": "Weight", "m": "Tạ, cân nặng", "e": "He lifts heavy weights."},
+        {"w": "Fit", "m": "Khỏe mạnh, cân đối", "e": "She stays fit and strong."}
+      ]
+    },
+    {
+      "name": "Healthy Habits",
+      "category": "Health",
+      "words": [
+        {"w": "Sleep", "m": "Ngủ", "e": "Get enough sleep at night."},
+        {"w": "Diet", "m": "Chế độ ăn", "e": "A balanced diet is important."},
+        {"w": "Hydrate", "m": "Bổ sung nước", "e": "Hydrate during exercise."},
+        {"w": "Rest", "m": "Nghỉ ngơi", "e": "Take a rest when tired."},
+        {"w": "Relax", "m": "Thư giãn", "e": "Relax after a long day."},
+        {"w": "Nutrition", "m": "Dinh dưỡng", "e": "Good nutrition boosts energy."},
+        {"w": "Vegetable", "m": "Rau củ", "e": "Eat more vegetables."},
+        {"w": "Avoid", "m": "Tránh", "e": "Avoid too much sugar."},
+        {"w": "Routine", "m": "Thói quen", "e": "A healthy routine helps a lot."},
+        {"w": "Balance", "m": "Cân bằng", "e": "Find balance in your life."}
+      ]
+    },
+    {
+      "name": "Emergencies",
+      "category": "Health",
+      "words": [
+        {"w": "Help", "m": "Giúp đỡ", "e": "Call for help immediately."},
+        {"w": "Danger", "m": "Nguy hiểm", "e": "Stay away from danger."},
+        {"w": "Fire", "m": "Hỏa hoạn", "e": "There is a fire in the building."},
+        {"w": "Accident", "m": "Tai nạn", "e": "There was a car accident."},
+        {"w": "Rescue", "m": "Cứu hộ", "e": "Rescue teams arrived fast."},
+        {"w": "First aid", "m": "Sơ cứu", "e": "She knows first aid."},
+        {"w": "Police", "m": "Cảnh sát", "e": "Call the police now."},
+        {"w": "Safety", "m": "An toàn", "e": "Safety comes first."},
+        {"w": "Warning", "m": "Cảnh báo", "e": "Listen to the warning."},
+        {"w": "Escape", "m": "Thoát hiểm", "e": "Find the escape route."}
+      ]
+    },
+    {
+      "name": "Dental Care",
+      "category": "Health",
+      "words": [
+        {"w": "Tooth", "m": "Răng", "e": "My tooth hurts."},
+        {"w": "Dentist", "m": "Nha sĩ", "e": "Visit the dentist twice a year."},
+        {"w": "Toothache", "m": "Đau răng", "e": "A toothache is painful."},
+        {"w": "Cavity", "m": "Sâu răng", "e": "Sugar causes cavities."},
+        {"w": "Gum", "m": "Lợi, nướu", "e": "Healthy gums are pink."},
+        {"w": "Floss", "m": "Chỉ nha khoa", "e": "Floss your teeth daily."},
+        {"w": "Braces", "m": "Niềng răng", "e": "She wears braces."},
+        {"w": "Filling", "m": "Trám răng", "e": "The dentist did a filling."},
+        {"w": "Brush", "m": "Đánh răng", "e": "Brush after every meal."},
+        {"w": "Smile", "m": "Nụ cười", "e": "She has a bright smile."}
+      ]
+    },
+    {
+      "name": "Mental Health",
+      "category": "Health",
+      "words": [
+        {"w": "Stress", "m": "Căng thẳng", "e": "Too much stress is harmful."},
+        {"w": "Anxiety", "m": "Lo âu", "e": "She struggles with anxiety."},
+        {"w": "Calm", "m": "Bình tĩnh", "e": "Stay calm under pressure."},
+        {"w": "Mood", "m": "Tâm trạng", "e": "Music improves my mood."},
+        {"w": "Mindful", "m": "Chánh niệm", "e": "Be mindful of your breathing."},
+        {"w": "Therapy", "m": "Liệu pháp", "e": "Therapy can really help."},
+        {"w": "Confidence", "m": "Sự tự tin", "e": "Practice builds confidence."},
+        {"w": "Worry", "m": "Lo lắng", "e": "Try not to worry too much."},
+        {"w": "Support", "m": "Hỗ trợ", "e": "Friends give great support."},
+        {"w": "Wellbeing", "m": "Sự an lành", "e": "Sleep affects your wellbeing."}
+      ]
+    },
+    {
+      "name": "Computer Parts",
+      "category": "Technology",
+      "words": [
+        {"w": "Screen", "m": "Màn hình", "e": "The screen is very bright."},
+        {"w": "Keyboard", "m": "Bàn phím", "e": "Type on the keyboard."},
+        {"w": "Mouse", "m": "Chuột", "e": "Click with the mouse."},
+        {"w": "Monitor", "m": "Màn hình máy tính", "e": "I bought a bigger monitor."},
+        {"w": "Hard drive", "m": "Ổ cứng", "e": "The hard drive is full."},
+        {"w": "Memory", "m": "Bộ nhớ", "e": "This laptop has lots of memory."},
+        {"w": "Processor", "m": "Bộ xử lý", "e": "The processor is very fast."},
+        {"w": "Battery", "m": "Pin", "e": "My battery is low."},
+        {"w": "Charger", "m": "Bộ sạc", "e": "Where is my charger?"},
+        {"w": "Speaker", "m": "Loa", "e": "The speakers sound great."}
+      ]
+    },
+    {
+      "name": "The Internet",
+      "category": "Technology",
+      "words": [
+        {"w": "Website", "m": "Trang web", "e": "Visit our website."},
+        {"w": "Browser", "m": "Trình duyệt", "e": "Open your web browser."},
+        {"w": "Download", "m": "Tải xuống", "e": "Download the file here."},
+        {"w": "Upload", "m": "Tải lên", "e": "Upload your photo."},
+        {"w": "Link", "m": "Liên kết", "e": "Click on the link."},
+        {"w": "Wifi", "m": "Mạng không dây", "e": "The wifi is slow today."},
+        {"w": "Search", "m": "Tìm kiếm", "e": "Search for it online."},
+        {"w": "Network", "m": "Mạng", "e": "The network is down."},
+        {"w": "Password", "m": "Mật khẩu", "e": "Keep your password secret."},
+        {"w": "Online", "m": "Trực tuyến", "e": "She shops online a lot."}
+      ]
+    },
+    {
+      "name": "Smartphones",
+      "category": "Technology",
+      "words": [
+        {"w": "Phone", "m": "Điện thoại", "e": "My phone is new."},
+        {"w": "App", "m": "Ứng dụng", "e": "I downloaded a useful app."},
+        {"w": "Screen", "m": "Màn hình", "e": "The phone screen cracked."},
+        {"w": "Camera", "m": "Máy ảnh", "e": "The camera takes clear photos."},
+        {"w": "Notification", "m": "Thông báo", "e": "I got a notification."},
+        {"w": "Charge", "m": "Sạc", "e": "I need to charge my phone."},
+        {"w": "Text", "m": "Nhắn tin", "e": "Text me when you arrive."},
+        {"w": "Call", "m": "Gọi điện", "e": "Call me later."},
+        {"w": "Update", "m": "Cập nhật", "e": "Update the software."},
+        {"w": "Screenshot", "m": "Chụp màn hình", "e": "Send me a screenshot."}
+      ]
+    },
+    {
+      "name": "Social Media",
+      "category": "Technology",
+      "words": [
+        {"w": "Post", "m": "Bài đăng", "e": "She wrote a new post."},
+        {"w": "Like", "m": "Thích", "e": "The photo got many likes."},
+        {"w": "Share", "m": "Chia sẻ", "e": "Share the video with friends."},
+        {"w": "Comment", "m": "Bình luận", "e": "Leave a comment below."},
+        {"w": "Follow", "m": "Theo dõi", "e": "Follow us for updates."},
+        {"w": "Profile", "m": "Hồ sơ", "e": "Update your profile picture."},
+        {"w": "Account", "m": "Tài khoản", "e": "Create a new account."},
+        {"w": "Message", "m": "Tin nhắn", "e": "He sent me a message."},
+        {"w": "Hashtag", "m": "Thẻ bắt đầu bằng dấu thăng", "e": "Add a popular hashtag."},
+        {"w": "Trend", "m": "Xu hướng", "e": "That video is trending."}
+      ]
+    },
+    {
+      "name": "Software and Apps",
+      "category": "Technology",
+      "words": [
+        {"w": "Program", "m": "Chương trình", "e": "Install this program."},
+        {"w": "Install", "m": "Cài đặt", "e": "Install the app first."},
+        {"w": "File", "m": "Tệp tin", "e": "Save the file now."},
+        {"w": "Folder", "m": "Thư mục", "e": "Move it to this folder."},
+        {"w": "Save", "m": "Lưu", "e": "Don't forget to save."},
+        {"w": "Delete", "m": "Xóa", "e": "Delete the old files."},
+        {"w": "Setting", "m": "Cài đặt", "e": "Change it in the settings."},
+        {"w": "Backup", "m": "Sao lưu", "e": "Always back up your data."},
+        {"w": "Version", "m": "Phiên bản", "e": "Use the latest version."},
+        {"w": "Bug", "m": "Lỗi phần mềm", "e": "The app has a bug."}
+      ]
+    },
+    {
+      "name": "Online Shopping",
+      "category": "Technology",
+      "words": [
+        {"w": "Cart", "m": "Giỏ hàng", "e": "Add the item to your cart."},
+        {"w": "Checkout", "m": "Thanh toán", "e": "Proceed to checkout."},
+        {"w": "Order", "m": "Đơn hàng", "e": "My order arrived today."},
+        {"w": "Delivery", "m": "Giao hàng", "e": "Delivery is free."},
+        {"w": "Refund", "m": "Hoàn tiền", "e": "I asked for a refund."},
+        {"w": "Review", "m": "Đánh giá", "e": "Read the product reviews."},
+        {"w": "Coupon", "m": "Phiếu giảm giá", "e": "Use this coupon code."},
+        {"w": "Wishlist", "m": "Danh sách yêu thích", "e": "Add it to your wishlist."},
+        {"w": "Payment", "m": "Thanh toán", "e": "Choose a payment method."},
+        {"w": "Track", "m": "Theo dõi đơn", "e": "Track your package online."}
+      ]
+    },
+    {
+      "name": "Gaming",
+      "category": "Technology",
+      "words": [
+        {"w": "Game", "m": "Trò chơi", "e": "This game is exciting."},
+        {"w": "Player", "m": "Người chơi", "e": "Each player has a turn."},
+        {"w": "Level", "m": "Cấp độ", "e": "He reached the final level."},
+        {"w": "Score", "m": "Điểm", "e": "What's your high score?"},
+        {"w": "Win", "m": "Thắng", "e": "I won the match."},
+        {"w": "Lose", "m": "Thua", "e": "Don't be sad if you lose."},
+        {"w": "Controller", "m": "Tay cầm", "e": "Hold the controller properly."},
+        {"w": "Console", "m": "Máy chơi game", "e": "He bought a new console."},
+        {"w": "Character", "m": "Nhân vật", "e": "Choose your character."},
+        {"w": "Multiplayer", "m": "Nhiều người chơi", "e": "We played multiplayer mode."}
+      ]
+    },
+    {
+      "name": "Tech Verbs",
+      "category": "Technology",
+      "words": [
+        {"w": "Click", "m": "Nhấp chuột", "e": "Click the green button."},
+        {"w": "Type", "m": "Gõ phím", "e": "Type your name here."},
+        {"w": "Scroll", "m": "Cuộn", "e": "Scroll down the page."},
+        {"w": "Connect", "m": "Kết nối", "e": "Connect to the wifi."},
+        {"w": "Restart", "m": "Khởi động lại", "e": "Restart your computer."},
+        {"w": "Log in", "m": "Đăng nhập", "e": "Log in with your email."},
+        {"w": "Log out", "m": "Đăng xuất", "e": "Log out when you finish."},
+        {"w": "Browse", "m": "Lướt web", "e": "I browse the news daily."},
+        {"w": "Sync", "m": "Đồng bộ", "e": "Sync your files to the cloud."},
+        {"w": "Reset", "m": "Đặt lại", "e": "Reset your password."}
+      ]
+    },
+    {
+      "name": "Gadgets",
+      "category": "Technology",
+      "words": [
+        {"w": "Laptop", "m": "Máy tính xách tay", "e": "I work on my laptop."},
+        {"w": "Tablet", "m": "Máy tính bảng", "e": "She reads on a tablet."},
+        {"w": "Headphones", "m": "Tai nghe", "e": "He wears headphones on the bus."},
+        {"w": "Smartwatch", "m": "Đồng hồ thông minh", "e": "My smartwatch counts steps."},
+        {"w": "Drone", "m": "Máy bay không người lái", "e": "The drone took aerial photos."},
+        {"w": "Robot", "m": "Người máy", "e": "The robot cleans the floor."},
+        {"w": "Printer", "m": "Máy in", "e": "Connect the printer to wifi."},
+        {"w": "Webcam", "m": "Camera web", "e": "Turn on your webcam."},
+        {"w": "Power bank", "m": "Sạc dự phòng", "e": "I charge my phone with a power bank."},
+        {"w": "USB", "m": "Ổ USB", "e": "Save the file on a USB."}
+      ]
+    },
+    {
+      "name": "Coding Basics",
+      "category": "Technology",
+      "words": [
+        {"w": "Code", "m": "Mã lệnh", "e": "She writes clean code."},
+        {"w": "Program", "m": "Lập trình", "e": "He learned to program in school."},
+        {"w": "Data", "m": "Dữ liệu", "e": "The app stores user data."},
+        {"w": "Function", "m": "Hàm", "e": "This function adds two numbers."},
+        {"w": "Variable", "m": "Biến", "e": "Give the variable a clear name."},
+        {"w": "Loop", "m": "Vòng lặp", "e": "A loop repeats the code."},
+        {"w": "Error", "m": "Lỗi", "e": "Fix the error in line ten."},
+        {"w": "Debug", "m": "Gỡ lỗi", "e": "We debug the program together."},
+        {"w": "Algorithm", "m": "Thuật toán", "e": "This algorithm sorts numbers."},
+        {"w": "Database", "m": "Cơ sở dữ liệu", "e": "The database holds all records."}
+      ]
+    },
+    {
+      "name": "Wild Animals",
+      "category": "Nature",
+      "words": [
+        {"w": "Lion", "m": "Sư tử", "e": "The lion is the king of the jungle."},
+        {"w": "Tiger", "m": "Hổ", "e": "The tiger has orange fur."},
+        {"w": "Elephant", "m": "Voi", "e": "Elephants are very large."},
+        {"w": "Bear", "m": "Gấu", "e": "The bear sleeps in winter."},
+        {"w": "Wolf", "m": "Chó sói", "e": "Wolves hunt in packs."},
+        {"w": "Fox", "m": "Cáo", "e": "The fox is clever."},
+        {"w": "Monkey", "m": "Khỉ", "e": "Monkeys climb trees."},
+        {"w": "Giraffe", "m": "Hươu cao cổ", "e": "Giraffes have long necks."},
+        {"w": "Zebra", "m": "Ngựa vằn", "e": "Zebras have black stripes."},
+        {"w": "Deer", "m": "Hươu, nai", "e": "A deer ran across the road."}
+      ]
+    },
+    {
+      "name": "Farm Animals",
+      "category": "Nature",
+      "words": [
+        {"w": "Cow", "m": "Bò", "e": "The cow gives milk."},
+        {"w": "Pig", "m": "Lợn, heo", "e": "The pig rolls in the mud."},
+        {"w": "Chicken", "m": "Gà", "e": "The chicken lays eggs."},
+        {"w": "Duck", "m": "Vịt", "e": "Ducks swim in the pond."},
+        {"w": "Horse", "m": "Ngựa", "e": "She rides a brown horse."},
+        {"w": "Sheep", "m": "Cừu", "e": "Sheep give us wool."},
+        {"w": "Goat", "m": "Dê", "e": "The goat eats grass."},
+        {"w": "Rabbit", "m": "Thỏ", "e": "The rabbit hops fast."},
+        {"w": "Goose", "m": "Ngỗng", "e": "The goose is noisy."},
+        {"w": "Donkey", "m": "Lừa", "e": "The donkey carries heavy bags."}
+      ]
+    },
+    {
+      "name": "Birds",
+      "category": "Nature",
+      "words": [
+        {"w": "Sparrow", "m": "Chim sẻ", "e": "A sparrow sat on the fence."},
+        {"w": "Eagle", "m": "Đại bàng", "e": "The eagle flew high."},
+        {"w": "Owl", "m": "Cú mèo", "e": "The owl hunts at night."},
+        {"w": "Parrot", "m": "Vẹt", "e": "The parrot can talk."},
+        {"w": "Peacock", "m": "Công", "e": "The peacock spread its feathers."},
+        {"w": "Penguin", "m": "Chim cánh cụt", "e": "Penguins live in cold places."},
+        {"w": "Crow", "m": "Quạ", "e": "The crow is black."},
+        {"w": "Pigeon", "m": "Bồ câu", "e": "Pigeons live in the city."},
+        {"w": "Swan", "m": "Thiên nga", "e": "The swan glides on the lake."},
+        {"w": "Chicken", "m": "Gà", "e": "The chicken pecks at seeds."}
+      ]
+    },
+    {
+      "name": "Insects",
+      "category": "Nature",
+      "words": [
+        {"w": "Ant", "m": "Kiến", "e": "Ants work together."},
+        {"w": "Bee", "m": "Ong", "e": "Bees make honey."},
+        {"w": "Butterfly", "m": "Bướm", "e": "The butterfly is colorful."},
+        {"w": "Fly", "m": "Ruồi", "e": "A fly landed on the food."},
+        {"w": "Mosquito", "m": "Muỗi", "e": "Mosquitoes bite at night."},
+        {"w": "Spider", "m": "Nhện", "e": "The spider made a web."},
+        {"w": "Ladybug", "m": "Bọ rùa", "e": "A ladybug has red wings."},
+        {"w": "Grasshopper", "m": "Châu chấu", "e": "The grasshopper jumped away."},
+        {"w": "Cockroach", "m": "Gián", "e": "I hate cockroaches."},
+        {"w": "Dragonfly", "m": "Chuồn chuồn", "e": "A dragonfly flew over the pond."}
+      ]
+    },
+    {
+      "name": "Sea Animals",
+      "category": "Nature",
+      "words": [
+        {"w": "Fish", "m": "Cá", "e": "Many fish live in the sea."},
+        {"w": "Shark", "m": "Cá mập", "e": "Sharks have sharp teeth."},
+        {"w": "Whale", "m": "Cá voi", "e": "The whale is huge."},
+        {"w": "Dolphin", "m": "Cá heo", "e": "Dolphins are very smart."},
+        {"w": "Octopus", "m": "Bạch tuộc", "e": "An octopus has eight arms."},
+        {"w": "Jellyfish", "m": "Sứa", "e": "The jellyfish can sting."},
+        {"w": "Turtle", "m": "Rùa biển", "e": "The turtle swims slowly."},
+        {"w": "Crab", "m": "Cua", "e": "The crab walks sideways."},
+        {"w": "Seal", "m": "Hải cẩu", "e": "The seal rested on the rock."},
+        {"w": "Starfish", "m": "Sao biển", "e": "A starfish has five arms."}
+      ]
+    },
+    {
+      "name": "Trees and Plants",
+      "category": "Nature",
+      "words": [
+        {"w": "Tree", "m": "Cây", "e": "The tree is very tall."},
+        {"w": "Leaf", "m": "Lá", "e": "The leaf turned yellow."},
+        {"w": "Root", "m": "Rễ", "e": "The roots are deep."},
+        {"w": "Branch", "m": "Cành", "e": "A bird sat on the branch."},
+        {"w": "Trunk", "m": "Thân cây", "e": "The trunk is thick."},
+        {"w": "Grass", "m": "Cỏ", "e": "The grass is green."},
+        {"w": "Seed", "m": "Hạt giống", "e": "Plant the seed in soil."},
+        {"w": "Bush", "m": "Bụi cây", "e": "A rabbit hid in the bush."},
+        {"w": "Forest", "m": "Rừng", "e": "The forest is full of life."},
+        {"w": "Bamboo", "m": "Tre", "e": "Pandas eat bamboo."}
+      ]
+    },
+    {
+      "name": "Flowers",
+      "category": "Nature",
+      "words": [
+        {"w": "Rose", "m": "Hoa hồng", "e": "He gave her a red rose."},
+        {"w": "Lily", "m": "Hoa loa kèn", "e": "The lily smells sweet."},
+        {"w": "Sunflower", "m": "Hoa hướng dương", "e": "Sunflowers face the sun."},
+        {"w": "Tulip", "m": "Hoa tulip", "e": "Tulips bloom in spring."},
+        {"w": "Lotus", "m": "Hoa sen", "e": "The lotus grows in ponds."},
+        {"w": "Daisy", "m": "Hoa cúc", "e": "She picked a white daisy."},
+        {"w": "Orchid", "m": "Hoa lan", "e": "Orchids are elegant."},
+        {"w": "Petal", "m": "Cánh hoa", "e": "The petals fell to the ground."},
+        {"w": "Bloom", "m": "Nở hoa", "e": "The flowers bloom in April."},
+        {"w": "Bouquet", "m": "Bó hoa", "e": "He bought a bouquet of flowers."}
+      ]
+    },
+    {
+      "name": "Weather",
+      "category": "Nature",
+      "words": [
+        {"w": "Sunny", "m": "Nắng", "e": "It is sunny today."},
+        {"w": "Rainy", "m": "Mưa", "e": "Take an umbrella on rainy days."},
+        {"w": "Cloudy", "m": "Nhiều mây", "e": "The sky is cloudy."},
+        {"w": "Windy", "m": "Có gió", "e": "It is windy on the hill."},
+        {"w": "Snowy", "m": "Có tuyết", "e": "Winter is cold and snowy."},
+        {"w": "Storm", "m": "Bão", "e": "A storm is coming."},
+        {"w": "Fog", "m": "Sương mù", "e": "The fog made driving hard."},
+        {"w": "Thunder", "m": "Sấm", "e": "The thunder was very loud."},
+        {"w": "Temperature", "m": "Nhiệt độ", "e": "The temperature is rising."},
+        {"w": "Rainbow", "m": "Cầu vồng", "e": "A rainbow appeared after the rain."}
+      ]
+    },
+    {
+      "name": "Natural Disasters",
+      "category": "Nature",
+      "words": [
+        {"w": "Earthquake", "m": "Động đất", "e": "The earthquake shook the city."},
+        {"w": "Flood", "m": "Lũ lụt", "e": "The flood damaged many homes."},
+        {"w": "Hurricane", "m": "Bão lớn", "e": "The hurricane hit the coast."},
+        {"w": "Tsunami", "m": "Sóng thần", "e": "The tsunami warning saved lives."},
+        {"w": "Drought", "m": "Hạn hán", "e": "The drought ruined the crops."},
+        {"w": "Volcano", "m": "Núi lửa", "e": "The volcano erupted suddenly."},
+        {"w": "Landslide", "m": "Lở đất", "e": "Rain caused a landslide."},
+        {"w": "Wildfire", "m": "Cháy rừng", "e": "The wildfire spread quickly."},
+        {"w": "Tornado", "m": "Lốc xoáy", "e": "A tornado destroyed the barn."},
+        {"w": "Disaster", "m": "Thảm họa", "e": "The flood was a disaster."}
+      ]
+    },
+    {
+      "name": "Landscapes",
+      "category": "Nature",
+      "words": [
+        {"w": "Mountain", "m": "Núi", "e": "The mountain is covered in snow."},
+        {"w": "River", "m": "Sông", "e": "The river flows to the sea."},
+        {"w": "Lake", "m": "Hồ", "e": "The lake is calm and clear."},
+        {"w": "Sea", "m": "Biển", "e": "The sea is deep and blue."},
+        {"w": "Desert", "m": "Sa mạc", "e": "The desert is very dry."},
+        {"w": "Valley", "m": "Thung lũng", "e": "The valley is green."},
+        {"w": "Hill", "m": "Đồi", "e": "We climbed a small hill."},
+        {"w": "Island", "m": "Đảo", "e": "They live on a small island."},
+        {"w": "Waterfall", "m": "Thác nước", "e": "The waterfall is beautiful."},
+        {"w": "Cave", "m": "Hang động", "e": "We explored a dark cave."}
+      ]
+    },
+    {
+      "name": "Clothing",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Shirt", "m": "Áo sơ mi", "e": "He wears a white shirt."},
+        {"w": "Trousers", "m": "Quần dài", "e": "These trousers are too long."},
+        {"w": "Dress", "m": "Váy liền", "e": "She bought a red dress."},
+        {"w": "Skirt", "m": "Chân váy", "e": "The skirt is very pretty."},
+        {"w": "Jacket", "m": "Áo khoác", "e": "Wear a jacket; it's cold."},
+        {"w": "Sweater", "m": "Áo len", "e": "This sweater is warm."},
+        {"w": "Shoes", "m": "Giày", "e": "My shoes are new."},
+        {"w": "Hat", "m": "Mũ", "e": "He wears a hat in summer."},
+        {"w": "Socks", "m": "Tất", "e": "Put on clean socks."},
+        {"w": "Jeans", "m": "Quần bò", "e": "She loves wearing jeans."}
+      ]
+    },
+    {
+      "name": "Accessories",
+      "category": "Daily Life",
+      "words": [
+        {"w": "Watch", "m": "Đồng hồ đeo tay", "e": "He checked his watch."},
+        {"w": "Ring", "m": "Nhẫn", "e": "She wears a gold ring."},
+        {"w": "Necklace", "m": "Dây chuyền", "e": "The necklace is beautiful."},
+        {"w": "Bracelet", "m": "Vòng tay", "e": "He gave her a bracelet."},
+        {"w": "Earrings", "m": "Bông tai", "e": "Her earrings sparkle."},
+        {"w": "Belt", "m": "Thắt lưng", "e": "Wear a brown belt."},
+        {"w": "Scarf", "m": "Khăn quàng", "e": "A scarf keeps you warm."},
+        {"w": "Glasses", "m": "Kính mắt", "e": "He wears reading glasses."},
+        {"w": "Wallet", "m": "Ví", "e": "I lost my wallet."},
+        {"w": "Handbag", "m": "Túi xách", "e": "Her handbag is expensive."}
+      ]
+    },
+    {
+      "name": "Colors",
+      "category": "General",
+      "words": [
+        {"w": "Red", "m": "Màu đỏ", "e": "The apple is red."},
+        {"w": "Blue", "m": "Màu xanh dương", "e": "The sky is blue."},
+        {"w": "Green", "m": "Màu xanh lá", "e": "The grass is green."},
+        {"w": "Yellow", "m": "Màu vàng", "e": "The sun looks yellow."},
+        {"w": "Black", "m": "Màu đen", "e": "He wore a black suit."},
+        {"w": "White", "m": "Màu trắng", "e": "Snow is white."},
+        {"w": "Orange", "m": "Màu cam", "e": "The pumpkin is orange."},
+        {"w": "Purple", "m": "Màu tím", "e": "She likes purple flowers."},
+        {"w": "Pink", "m": "Màu hồng", "e": "The dress is pink."},
+        {"w": "Brown", "m": "Màu nâu", "e": "The bear is brown."}
+      ]
+    },
+    {
+      "name": "Shapes",
+      "category": "General",
+      "words": [
+        {"w": "Circle", "m": "Hình tròn", "e": "Draw a circle."},
+        {"w": "Square", "m": "Hình vuông", "e": "The box is a square."},
+        {"w": "Triangle", "m": "Hình tam giác", "e": "A triangle has three sides."},
+        {"w": "Rectangle", "m": "Hình chữ nhật", "e": "The door is a rectangle."},
+        {"w": "Star", "m": "Hình ngôi sao", "e": "She drew a gold star."},
+        {"w": "Heart", "m": "Hình trái tim", "e": "He drew a red heart."},
+        {"w": "Oval", "m": "Hình bầu dục", "e": "An egg has an oval shape."},
+        {"w": "Diamond", "m": "Hình thoi", "e": "The kite is a diamond shape."},
+        {"w": "Line", "m": "Đường thẳng", "e": "Draw a straight line."},
+        {"w": "Round", "m": "Tròn", "e": "The ball is round."}
+      ]
+    },
+    {
+      "name": "Numbers and Quantities",
+      "category": "General",
+      "words": [
+        {"w": "One", "m": "Một", "e": "I have one brother."},
+        {"w": "Hundred", "m": "Trăm", "e": "There are a hundred students."},
+        {"w": "Thousand", "m": "Nghìn", "e": "The car costs ten thousand dollars."},
+        {"w": "Many", "m": "Nhiều", "e": "There are many cars."},
+        {"w": "Few", "m": "Ít", "e": "Only a few people came."},
+        {"w": "Half", "m": "Một nửa", "e": "I ate half the cake."},
+        {"w": "Dozen", "m": "Tá (mười hai)", "e": "Buy a dozen eggs."},
+        {"w": "Pair", "m": "Đôi, cặp", "e": "I bought a pair of shoes."},
+        {"w": "Several", "m": "Vài", "e": "She has several books."},
+        {"w": "Enough", "m": "Đủ", "e": "We have enough food."}
+      ]
+    },
+    {
+      "name": "Time and Dates",
+      "category": "General",
+      "words": [
+        {"w": "Hour", "m": "Giờ", "e": "The trip takes one hour."},
+        {"w": "Minute", "m": "Phút", "e": "Wait a minute, please."},
+        {"w": "Second", "m": "Giây", "e": "It took only a second."},
+        {"w": "Today", "m": "Hôm nay", "e": "Today is my birthday."},
+        {"w": "Tomorrow", "m": "Ngày mai", "e": "See you tomorrow."},
+        {"w": "Yesterday", "m": "Hôm qua", "e": "It rained yesterday."},
+        {"w": "Week", "m": "Tuần", "e": "I work five days a week."},
+        {"w": "Month", "m": "Tháng", "e": "There are twelve months."},
+        {"w": "Year", "m": "Năm", "e": "Happy New Year!"},
+        {"w": "Clock", "m": "Đồng hồ", "e": "The clock shows three."}
+      ]
+    },
+    {
+      "name": "Days and Months",
+      "category": "General",
+      "words": [
+        {"w": "Monday", "m": "Thứ Hai", "e": "School starts on Monday."},
+        {"w": "Friday", "m": "Thứ Sáu", "e": "We relax on Friday night."},
+        {"w": "Sunday", "m": "Chủ Nhật", "e": "I rest on Sunday."},
+        {"w": "Weekend", "m": "Cuối tuần", "e": "We travel on the weekend."},
+        {"w": "January", "m": "Tháng Một", "e": "The year begins in January."},
+        {"w": "April", "m": "Tháng Tư", "e": "Flowers bloom in April."},
+        {"w": "July", "m": "Tháng Bảy", "e": "Summer is hottest in July."},
+        {"w": "December", "m": "Tháng Mười Hai", "e": "Christmas is in December."},
+        {"w": "Season", "m": "Mùa", "e": "Spring is my favorite season."},
+        {"w": "Calendar", "m": "Lịch", "e": "Mark the date on the calendar."}
+      ]
+    },
+    {
+      "name": "Emotions and Feelings",
+      "category": "People",
+      "words": [
+        {"w": "Happy", "m": "Vui vẻ", "e": "She feels happy today."},
+        {"w": "Sad", "m": "Buồn", "e": "He looked sad after the news."},
+        {"w": "Angry", "m": "Tức giận", "e": "Don't be angry with me."},
+        {"w": "Afraid", "m": "Sợ hãi", "e": "She is afraid of spiders."},
+        {"w": "Excited", "m": "Hào hứng", "e": "I am excited about the trip."},
+        {"w": "Tired", "m": "Mệt mỏi", "e": "I feel tired after work."},
+        {"w": "Bored", "m": "Chán", "e": "The kids are bored."},
+        {"w": "Surprised", "m": "Ngạc nhiên", "e": "She was surprised by the gift."},
+        {"w": "Nervous", "m": "Lo lắng, hồi hộp", "e": "He felt nervous before the test."},
+        {"w": "Proud", "m": "Tự hào", "e": "I am proud of you."}
+      ]
+    },
+    {
+      "name": "Hobbies",
+      "category": "Hobbies",
+      "words": [
+        {"w": "Reading", "m": "Đọc sách", "e": "Reading is my favorite hobby."},
+        {"w": "Drawing", "m": "Vẽ", "e": "She is good at drawing."},
+        {"w": "Cooking", "m": "Nấu ăn", "e": "Cooking relaxes me."},
+        {"w": "Gardening", "m": "Làm vườn", "e": "He enjoys gardening on weekends."},
+        {"w": "Photography", "m": "Nhiếp ảnh", "e": "Photography is her passion."},
+        {"w": "Fishing", "m": "Câu cá", "e": "We go fishing every summer."},
+        {"w": "Dancing", "m": "Khiêu vũ", "e": "She loves dancing."},
+        {"w": "Singing", "m": "Ca hát", "e": "He enjoys singing in the shower."},
+        {"w": "Collecting", "m": "Sưu tầm", "e": "Collecting stamps is fun."},
+        {"w": "Traveling", "m": "Du lịch", "e": "Traveling broadens the mind."}
+      ]
+    },
+    {
+      "name": "Sports",
+      "category": "Sports",
+      "words": [
+        {"w": "Football", "m": "Bóng đá", "e": "He plays football every weekend."},
+        {"w": "Basketball", "m": "Bóng rổ", "e": "Basketball is a fast game."},
+        {"w": "Tennis", "m": "Quần vợt", "e": "She plays tennis well."},
+        {"w": "Swimming", "m": "Bơi lội", "e": "Swimming is great exercise."},
+        {"w": "Running", "m": "Chạy bộ", "e": "Running keeps me fit."},
+        {"w": "Cycling", "m": "Đạp xe", "e": "Cycling is good for the heart."},
+        {"w": "Boxing", "m": "Quyền anh", "e": "Boxing requires strength."},
+        {"w": "Volleyball", "m": "Bóng chuyền", "e": "We play volleyball on the beach."},
+        {"w": "Badminton", "m": "Cầu lông", "e": "Badminton is popular in Asia."},
+        {"w": "Golf", "m": "Gôn", "e": "Golf is a calm sport."}
+      ]
+    },
+    {
+      "name": "Places in Town",
+      "category": "Society",
+      "words": [
+        {"w": "Park", "m": "Công viên", "e": "We walk in the park."},
+        {"w": "Hospital", "m": "Bệnh viện", "e": "The hospital is nearby."},
+        {"w": "School", "m": "Trường học", "e": "The school is on Main Street."},
+        {"w": "Market", "m": "Chợ", "e": "She buys fish at the market."},
+        {"w": "Bank", "m": "Ngân hàng", "e": "The bank is closed on Sunday."},
+        {"w": "Church", "m": "Nhà thờ", "e": "The church is very old."},
+        {"w": "Station", "m": "Nhà ga", "e": "Meet me at the station."},
+        {"w": "Cinema", "m": "Rạp chiếu phim", "e": "We watched a film at the cinema."},
+        {"w": "Restaurant", "m": "Nhà hàng", "e": "This restaurant is famous."},
+        {"w": "Post office", "m": "Bưu điện", "e": "Mail the letter at the post office."}
+      ]
+    },
+    {
+      "name": "Shopping",
+      "category": "Society",
+      "words": [
+        {"w": "Shop", "m": "Cửa hàng", "e": "The shop opens at nine."},
+        {"w": "Customer", "m": "Khách hàng", "e": "The customer paid in cash."},
+        {"w": "Price", "m": "Giá", "e": "What is the price?"},
+        {"w": "Cheap", "m": "Rẻ", "e": "These shoes are cheap."},
+        {"w": "Expensive", "m": "Đắt", "e": "That bag is too expensive."},
+        {"w": "Sale", "m": "Đợt giảm giá", "e": "Everything is on sale."},
+        {"w": "Receipt", "m": "Hóa đơn", "e": "Keep your receipt."},
+        {"w": "Cashier", "m": "Thu ngân", "e": "Pay the cashier over there."},
+        {"w": "Change", "m": "Tiền thừa", "e": "Here is your change."},
+        {"w": "Bargain", "m": "Mặc cả", "e": "You can bargain at the market."}
+      ]
+    },
+    {
+      "name": "At the Bank",
+      "category": "Society",
+      "words": [
+        {"w": "Deposit", "m": "Gửi tiền", "e": "I want to deposit some money."},
+        {"w": "Withdraw", "m": "Rút tiền", "e": "She withdrew cash from the ATM."},
+        {"w": "Balance", "m": "Số dư", "e": "Check your account balance."},
+        {"w": "Transfer", "m": "Chuyển khoản", "e": "Transfer the money online."},
+        {"w": "ATM", "m": "Máy rút tiền", "e": "There is an ATM nearby."},
+        {"w": "Credit card", "m": "Thẻ tín dụng", "e": "I paid with a credit card."},
+        {"w": "Cashier", "m": "Giao dịch viên", "e": "The cashier counted the notes."},
+        {"w": "Statement", "m": "Sao kê", "e": "I received my bank statement."},
+        {"w": "Sign", "m": "Ký tên", "e": "Sign here, please."},
+        {"w": "Interest", "m": "Lãi suất", "e": "The savings earn interest."}
+      ]
+    },
+    {
+      "name": "Public Services",
+      "category": "Society",
+      "words": [
+        {"w": "Police", "m": "Cảnh sát", "e": "The police keep us safe."},
+        {"w": "Firefighter", "m": "Lính cứu hỏa", "e": "Firefighters are brave."},
+        {"w": "Hospital", "m": "Bệnh viện", "e": "The hospital serves the whole city."},
+        {"w": "Library", "m": "Thư viện", "e": "The public library is free."},
+        {"w": "Electricity", "m": "Điện", "e": "The electricity went out."},
+        {"w": "Water supply", "m": "Cấp nước", "e": "The water supply is clean."},
+        {"w": "Garbage collection", "m": "Thu gom rác", "e": "Garbage collection is on Monday."},
+        {"w": "Public transport", "m": "Giao thông công cộng", "e": "Public transport is cheap here."},
+        {"w": "Mail", "m": "Thư từ", "e": "The mail arrives in the morning."},
+        {"w": "Council", "m": "Hội đồng", "e": "The city council made a decision."}
+      ]
+    },
+    {
+      "name": "Crime and Law",
+      "category": "Society",
+      "words": [
+        {"w": "Crime", "m": "Tội phạm", "e": "The city has little crime."},
+        {"w": "Thief", "m": "Kẻ trộm", "e": "The thief stole a bike."},
+        {"w": "Steal", "m": "Trộm cắp", "e": "Don't steal anything."},
+        {"w": "Police", "m": "Cảnh sát", "e": "Call the police."},
+        {"w": "Court", "m": "Tòa án", "e": "The case went to court."},
+        {"w": "Judge", "m": "Thẩm phán", "e": "The judge made a decision."},
+        {"w": "Lawyer", "m": "Luật sư", "e": "She hired a good lawyer."},
+        {"w": "Prison", "m": "Nhà tù", "e": "He spent a year in prison."},
+        {"w": "Witness", "m": "Nhân chứng", "e": "The witness told the truth."},
+        {"w": "Guilty", "m": "Có tội", "e": "The man was found guilty."}
+      ]
+    },
+    {
+      "name": "Environment",
+      "category": "Society",
+      "words": [
+        {"w": "Pollution", "m": "Ô nhiễm", "e": "Air pollution is a big problem."},
+        {"w": "Recycle", "m": "Tái chế", "e": "We recycle paper and plastic."},
+        {"w": "Climate", "m": "Khí hậu", "e": "The climate is changing."},
+        {"w": "Energy", "m": "Năng lượng", "e": "Solar energy is clean."},
+        {"w": "Waste", "m": "Rác thải", "e": "Reduce plastic waste."},
+        {"w": "Protect", "m": "Bảo vệ", "e": "We must protect nature."},
+        {"w": "Plastic", "m": "Nhựa", "e": "Plastic harms the ocean."},
+        {"w": "Forest", "m": "Rừng", "e": "Forests produce oxygen."},
+        {"w": "Global warming", "m": "Nóng lên toàn cầu", "e": "Global warming melts the ice."},
+        {"w": "Save", "m": "Tiết kiệm, cứu", "e": "Save water every day."}
+      ]
+    },
+    {
+      "name": "Politics and Government",
+      "category": "Society",
+      "words": [
+        {"w": "Government", "m": "Chính phủ", "e": "The government passed a new law."},
+        {"w": "President", "m": "Tổng thống", "e": "The president gave a speech."},
+        {"w": "Election", "m": "Bầu cử", "e": "The election is next month."},
+        {"w": "Vote", "m": "Bỏ phiếu", "e": "Everyone should vote."},
+        {"w": "Law", "m": "Luật", "e": "We must obey the law."},
+        {"w": "Citizen", "m": "Công dân", "e": "Every citizen has rights."},
+        {"w": "Policy", "m": "Chính sách", "e": "The new policy helps farmers."},
+        {"w": "Minister", "m": "Bộ trưởng", "e": "The minister visited the school."},
+        {"w": "Party", "m": "Đảng phái", "e": "She joined a political party."},
+        {"w": "Rights", "m": "Quyền lợi", "e": "Human rights are important."}
+      ]
+    },
+    {
+      "name": "Festivals and Holidays",
+      "category": "Society",
+      "words": [
+        {"w": "Festival", "m": "Lễ hội", "e": "The festival lasts three days."},
+        {"w": "Holiday", "m": "Ngày lễ", "e": "We travel during the holiday."},
+        {"w": "Celebrate", "m": "Ăn mừng", "e": "We celebrate the new year."},
+        {"w": "Gift", "m": "Quà tặng", "e": "She gave me a gift."},
+        {"w": "Fireworks", "m": "Pháo hoa", "e": "The fireworks were amazing."},
+        {"w": "Decoration", "m": "Trang trí", "e": "The decorations look festive."},
+        {"w": "Tradition", "m": "Truyền thống", "e": "It is an old tradition."},
+        {"w": "Parade", "m": "Diễu hành", "e": "We watched the street parade."},
+        {"w": "Lantern", "m": "Đèn lồng", "e": "Children carry bright lanterns."},
+        {"w": "Feast", "m": "Bữa tiệc lớn", "e": "The family shared a big feast."}
+      ]
+    },
+    {
+      "name": "Music and Arts",
+      "category": "Hobbies",
+      "words": [
+        {"w": "Music", "m": "Âm nhạc", "e": "Music makes me happy."},
+        {"w": "Song", "m": "Bài hát", "e": "This is my favorite song."},
+        {"w": "Singer", "m": "Ca sĩ", "e": "The singer has a lovely voice."},
+        {"w": "Guitar", "m": "Đàn ghi ta", "e": "He plays the guitar well."},
+        {"w": "Piano", "m": "Đàn piano", "e": "She practices the piano daily."},
+        {"w": "Painting", "m": "Bức tranh", "e": "The painting is worth a lot."},
+        {"w": "Artist", "m": "Nghệ sĩ", "e": "The artist painted a portrait."},
+        {"w": "Concert", "m": "Buổi hòa nhạc", "e": "We went to a concert."},
+        {"w": "Dance", "m": "Nhảy múa", "e": "They dance beautifully."},
+        {"w": "Stage", "m": "Sân khấu", "e": "The band played on stage."}
+      ]
+    },
+    {
+      "name": "Communication and Phone",
+      "category": "Society",
+      "words": [
+        {"w": "Call", "m": "Cuộc gọi", "e": "I missed your call."},
+        {"w": "Answer", "m": "Trả lời", "e": "Please answer the phone."},
+        {"w": "Hang up", "m": "Cúp máy", "e": "Don't hang up yet."},
+        {"w": "Voicemail", "m": "Hộp thư thoại", "e": "Leave a voicemail."},
+        {"w": "Ring", "m": "Đổ chuông", "e": "The phone is ringing."},
+        {"w": "Speak", "m": "Nói chuyện", "e": "Can I speak to Mr. Lee?"},
+        {"w": "Number", "m": "Số điện thoại", "e": "What is your phone number?"},
+        {"w": "Busy", "m": "Bận, máy bận", "e": "The line is busy."},
+        {"w": "Contact", "m": "Liên lạc", "e": "Keep in contact with me."},
+        {"w": "Conversation", "m": "Cuộc trò chuyện", "e": "We had a long conversation."}
+      ]
+    }
+  ]
+}
